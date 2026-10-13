@@ -46,3 +46,21 @@ function renderSections(){
   document.querySelector('.clear-search').hidden=!query;
 }
 render();
+
+// Only the brunch is editable. Keep the bundled menu if the API is unavailable.
+async function loadPublicBrunch(){
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
+  try{
+    const api=String(import.meta.env.VITE_BRUNCH_API_URL||'https://51-255-37-57.nip.io/api');
+    const url=new URL(api);url.searchParams.set('action','publicBrunch');
+    const response=await fetch(url,{cache:'no-store',signal:controller.signal});
+    if(!response.ok)return;
+    const result=await response.json(),value=result.brunch;
+    if(!result.success||!value||!Array.isArray(value.notice)||value.notice.length!==2||!value.notice.every(v=>typeof v==='string')||!Array.isArray(value.items)||value.items.length<1||value.items.length>30)return;
+    if(!value.items.every(item=>Array.isArray(item)&&item.length===5&&[0,1,3,4].every(i=>typeof item[i]==='string')&&Number.isFinite(item[2])&&item[2]>=0))return;
+    const brunch=categories.find(category=>category.id==='brunch');
+    if(brunch){brunch.notice=value.notice;brunch.items=value.items;renderSections();}
+  }catch{ /* Static menu remains available, even while the backend is offline. */ }
+  finally{clearTimeout(timeout)}
+}
+void loadPublicBrunch();

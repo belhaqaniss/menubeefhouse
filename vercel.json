@@ -1,5 +1,25 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "framework": "vite"
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "destination": "/reservation/index.html"
+    },
+    {
+      "source": "/reservation",
+      "destination": "/reservation/index.html"
+    },
+    {
+      "source": "/reservation/",
+      "destination": "/reservation/index.html"
+    }
+  ]
 }

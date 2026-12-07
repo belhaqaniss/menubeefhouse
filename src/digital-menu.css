@@ -10,3 +10,6 @@ footer{background:var(--wine);color:var(--cream);padding:40px max(6%,24px);displ
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .availability-note{display:inline-block;margin:0 0 12px;padding:10px 15px;border:1px solid var(--wine);color:var(--wine);font-size:12px;font-weight:600;line-height:1.5;letter-spacing:.025em}
+
+/* Five languages: dedicated row avoids overlap with the centred logo. */
+.masthead{padding-bottom:72px}.language{right:auto;left:50%;bottom:10px;transform:translateX(-50%);gap:10px;white-space:nowrap}.language button{min-width:44px;font-size:13px}.language button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}html[lang="zh-Hans"] .dish h3,html[lang="zh-Hans"] .category-heading h2{font-family:Arial,"Microsoft YaHei","PingFang SC",sans-serif}@media(max-width:760px){.masthead{padding-bottom:68px;justify-content:center}.language{right:auto;gap:6px;bottom:7px}.language button{padding:10px 6px}}

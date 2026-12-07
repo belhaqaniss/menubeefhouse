@@ -1,0 +1,907 @@
+{
+  "Cold starters & salads": [
+    "Entrantes fríos y ensaladas",
+    "Antipasti freddi e insalate",
+    "冷盘与沙拉"
+  ],
+  "Cold starters": [
+    "Entrantes fríos",
+    "Antipasti freddi",
+    "冷盘"
+  ],
+  "Hot starters": [
+    "Entrantes calientes",
+    "Antipasti caldi",
+    "热前菜"
+  ],
+  "Butcher’s cuts": [
+    "Cortes de carne",
+    "Tagli del macellaio",
+    "精选肉排"
+  ],
+  "Cuts & sharing platters": [
+    "Cortes y tablas para compartir",
+    "Tagli e grigliate da condividere",
+    "分享肉排与拼盘"
+  ],
+  "To share": [
+    "Para compartir",
+    "Da condividere",
+    "分享拼盘"
+  ],
+  "Signature dishes": [
+    "Platos de la casa",
+    "Piatti della casa",
+    "招牌菜"
+  ],
+  "Signatures": [
+    "Especialidades",
+    "Specialità",
+    "招牌菜"
+  ],
+  "Wagyu": [
+    "Wagyu",
+    "Wagyu",
+    "和牛"
+  ],
+  "Desserts": [
+    "Postres",
+    "Dolci",
+    "甜点"
+  ],
+  "Brunch": [
+    "Brunch",
+    "Brunch",
+    "早午餐"
+  ],
+  "Available on weekends only": [
+    "Disponible solo los fines de semana",
+    "Disponibile solo nel fine settimana",
+    "仅限周末供应"
+  ],
+  "Signature lattes": [
+    "Lattes de la casa",
+    "Latte speciali della casa",
+    "招牌拿铁"
+  ],
+  "Lattes": [
+    "Lattes",
+    "Latte speciali",
+    "拿铁"
+  ],
+  "Hot or iced · Matcha Tonic served iced": [
+    "Caliente o frío · Matcha Tonic servido frío",
+    "Caldo o freddo · Matcha Tonic servito freddo",
+    "可选热饮或冰饮 · 抹茶汤力仅供应冰饮"
+  ],
+  "Hot drinks": [
+    "Bebidas calientes",
+    "Bevande calde",
+    "热饮"
+  ],
+  "Cold drinks": [
+    "Bebidas frías",
+    "Bevande fredde",
+    "冷饮"
+  ],
+  "Mocktails": [
+    "Cócteles sin alcohol",
+    "Cocktail analcolici",
+    "无酒精鸡尾酒"
+  ],
+  "Duck foie gras": [
+    "Foie gras de pato",
+    "Foie gras d’anatra",
+    "鸭肝酱"
+  ],
+  "Fig chutney, brioche bread": [
+    "Chutney de higos, pan brioche",
+    "Chutney di fichi, pane brioche",
+    "无花果酸甜酱、布里欧修面包"
+  ],
+  "Classic beef carpaccio": [
+    "Carpaccio clásico de ternera",
+    "Carpaccio di manzo classico",
+    "经典生牛肉薄片"
+  ],
+  "Beef, parmesan, rocket, capers. Burrata supplement +€5": [
+    "Ternera, parmesano, rúcula y alcaparras. Extra de burrata +5 €",
+    "Manzo, parmigiano, rucola e capperi. Aggiunta di burrata +5 €",
+    "牛肉、帕尔马干酪、芝麻菜、刺山柑。加布拉塔奶酪 +5 €"
+  ],
+  "Caesar salad with free-range chicken": [
+    "Ensalada César con pollo de corral",
+    "Insalata Caesar con pollo ruspante",
+    "散养鸡肉凯撒沙拉"
+  ],
+  "Romaine, free-range chicken, anchovies, parmesan, croutons, soft-boiled egg": [
+    "Lechuga romana, pollo de corral, anchoas, parmesano, picatostes y huevo mollet",
+    "Lattuga romana, pollo ruspante, acciughe, parmigiano, crostini e uovo morbido",
+    "罗马生菜、散养鸡肉、凤尾鱼、帕尔马干酪、面包丁、溏心蛋"
+  ],
+  "Beef House salad": [
+    "Ensalada Beef House",
+    "Insalata Beef House",
+    "Beef House 招牌沙拉"
+  ],
+  "Grilled beef, comté, baby leaves, cherry tomatoes, pickled red onions, croutons": [
+    "Ternera a la parrilla, comté, brotes tiernos, tomates cherry, cebolla roja encurtida y picatostes",
+    "Manzo alla griglia, comté, misticanza, pomodorini, cipolla rossa sottaceto e crostini",
+    "烤牛肉、孔泰奶酪、嫩叶生菜、樱桃番茄、腌红洋葱、面包丁"
+  ],
+  "Grilled bone marrow": [
+    "Tuétano a la parrilla",
+    "Midollo alla griglia",
+    "烤牛骨髓"
+  ],
+  "Fleur de sel, parsley, toasted bread": [
+    "Flor de sal, perejil y pan tostado",
+    "Fior di sale, prezzemolo e pane tostato",
+    "盐之花、欧芹、烤面包"
+  ],
+  "Oven-roasted camembert": [
+    "Camembert al horno",
+    "Camembert al forno",
+    "烤卡芒贝尔奶酪"
+  ],
+  "Baby leaves, honey, thyme, toast with wild garlic": [
+    "Brotes tiernos, miel, tomillo y tostadas con ajo silvestre",
+    "Misticanza, miele, timo e pane tostato all’aglio orsino",
+    "嫩叶生菜、蜂蜜、百里香、熊葱烤面包"
+  ],
+  "Meat & Sushi Rice": [
+    "Carne y arroz de sushi",
+    "Carne e riso per sushi",
+    "牛肉寿司饭"
+  ],
+  "Wagyu & Sushi Rice": [
+    "Wagyu y arroz de sushi",
+    "Wagyu e riso per sushi",
+    "和牛寿司饭"
+  ],
+  "Delicate sushi rice, sweet onion confit and lightly seared Wagyu": [
+    "Arroz de sushi delicado, cebolla confitada y finas tiras de wagyu ligeramente selladas",
+    "Delicato riso per sushi, cipolla confit e fettine di Wagyu appena scottate",
+    "细腻寿司饭、慢炖洋葱、轻煎和牛薄片"
+  ],
+  "Truffle Cecina Croc": [
+    "Croc de cecina y trufa",
+    "Croc con cecina e tartufo",
+    "松露风干牛肉 Croc"
+  ],
+  "Truffle, cecina, comté": [
+    "Trufa, cecina y comté",
+    "Tartufo, cecina e comté",
+    "松露、西班牙风干牛肉、孔泰奶酪"
+  ],
+  "Beef House Tacos": [
+    "Tacos Beef House",
+    "Tacos Beef House",
+    "Beef House 塔可"
+  ],
+  "Savoury beef, creamy avocado, dynamite sauce": [
+    "Ternera sabrosa, aguacate cremoso y salsa dynamite",
+    "Manzo saporito, avocado cremoso e salsa dynamite",
+    "鲜香牛肉、绵软牛油果、Dynamite 酱"
+  ],
+  "Beef cassolette": [
+    "Cazuelita de ternera",
+    "Tegamino di manzo",
+    "焗牛肉小锅"
+  ],
+  "Smoked beef sauce, seared beef strips, melted cheddar, fried onions": [
+    "Salsa de ternera ahumada, tiras de ternera selladas, cheddar fundido y cebolla frita",
+    "Salsa di manzo affumicato, straccetti di manzo scottati, cheddar fuso e cipolle fritte",
+    "烟熏牛肉酱、香煎牛肉条、融化切达奶酪、炸洋葱"
+  ],
+  "Truffled fries basket": [
+    "Cesta de patatas fritas trufadas",
+    "Cestino di patatine al tartufo",
+    "松露薯条篮"
+  ],
+  "Golden fries, parmesan, a touch of truffle, drizzle of beef jus": [
+    "Patatas fritas doradas, parmesano, un toque de trufa y jugo de ternera",
+    "Patatine dorate, parmigiano, un tocco di tartufo e fondo di manzo",
+    "金黄薯条、帕尔马干酪、松露、牛肉原汁"
+  ],
+  "Ribeye steak": [
+    "Entrecot",
+    "Entrecôte",
+    "眼肉牛排"
+  ],
+  "Approx. 300 g · Juicy and marbled": [
+    "Aprox. 300 g · Jugoso y veteado",
+    "Circa 300 g · Succulenta e marezzata",
+    "约 300 克 · 多汁，油花丰富"
+  ],
+  "Sirloin steak": [
+    "Lomo alto deshuesado",
+    "Controfiletto",
+    "西冷牛排"
+  ],
+  "Approx. 300 g · Bold flavour, firm texture": [
+    "Aprox. 300 g · Sabor intenso y textura firme",
+    "Circa 300 g · Gusto deciso e consistenza soda",
+    "约 300 克 · 风味浓郁，口感紧实"
+  ],
+  "Butcher’s cut": [
+    "Corte del carnicero",
+    "Taglio del macellaio",
+    "主厨精选牛排"
+  ],
+  "Approx. 300 g · Tender and flavoursome": [
+    "Aprox. 300 g · Tierno y sabroso",
+    "Circa 300 g · Tenero e saporito",
+    "约 300 克 · 鲜嫩可口"
+  ],
+  "Hanger steak": [
+    "Solomillo de pulmón (onglet)",
+    "Lombatello di manzo",
+    "横膈膜牛排"
+  ],
+  "Approx. 300 g · Intense flavour, melting texture": [
+    "Aprox. 300 g · Sabor intenso y textura melosa",
+    "Circa 300 g · Sapore intenso e consistenza fondente",
+    "约 300 克 · 风味浓郁，口感软嫩"
+  ],
+  "Beef fillet": [
+    "Solomillo de ternera",
+    "Filetto di manzo",
+    "菲力牛排"
+  ],
+  "Approx. 220 g · Extremely tender": [
+    "Aprox. 220 g · Extraordinariamente tierno",
+    "Circa 220 g · Estremamente tenero",
+    "约 220 克 · 极致鲜嫩"
+  ],
+  "Beef tartare": [
+    "Tartar de ternera",
+    "Tartare di manzo",
+    "生牛肉塔塔"
+  ],
+  "Approx. 200 g · Hand-cut. Cooking supplement +€3": [
+    "Aprox. 200 g · Cortado a cuchillo. Cocinado por +3 €",
+    "Circa 200 g · Tagliata al coltello. Supplemento cottura +3 €",
+    "约 200 克 · 手工切制。加热烹调另加 3 €"
+  ],
+  "Grilled duck breast": [
+    "Magret de pato a la parrilla",
+    "Petto d’anatra alla griglia",
+    "烤鸭胸"
+  ],
+  "Pink at heart, reduced jus, honey and pistachio shards": [
+    "Centro rosado, jugo reducido, miel y pistachos troceados",
+    "Cuore rosato, fondo ridotto, miele e granella di pistacchio",
+    "内里粉红、浓缩肉汁、蜂蜜、开心果碎"
+  ],
+  "Grilled lamb cutlets": [
+    "Chuletas de cordero a la parrilla",
+    "Costolette d’agnello alla griglia",
+    "烤羊排"
+  ],
+  "Approx. 300 g · Flavourful and juicy": [
+    "Aprox. 300 g · Sabrosas y jugosas",
+    "Circa 300 g · Saporite e succulente",
+    "约 300 克 · 鲜香多汁"
+  ],
+  "Rib of beef": [
+    "Chuletón de ternera",
+    "Costata di manzo",
+    "带骨肋眼牛排"
+  ],
+  "Approx. 500 g · Generous and marbled": [
+    "Aprox. 500 g · Generoso y veteado",
+    "Circa 500 g · Generosa e marezzata",
+    "约 500 克 · 分量丰盛，油花丰富"
+  ],
+  "Châteaubriand": [
+    "Châteaubriand",
+    "Châteaubriand",
+    "夏多布里昂厚切牛柳"
+  ],
+  "Approx. 1 kg · 4 sides and 4 sauces of your choice": [
+    "Aprox. 1 kg · 4 guarniciones y 4 salsas a elegir",
+    "Circa 1 kg · 4 contorni e 4 salse a scelta",
+    "约 1 千克 · 可选 4 份配菜及 4 份酱汁"
+  ],
+  "Smoked beef short ribs": [
+    "Costillas de ternera ahumadas",
+    "Costine di manzo affumicate",
+    "烟熏牛肋排"
+  ],
+  "Approx. 1.5 kg · 4 sides and 4 sauces of your choice": [
+    "Aprox. 1,5 kg · 4 guarniciones y 4 salsas a elegir",
+    "Circa 1,5 kg · 4 contorni e 4 salse a scelta",
+    "约 1.5 千克 · 可选 4 份配菜及 4 份酱汁"
+  ],
+  "Tomahawk steak (Aberdeen Angus)": [
+    "Chuletón Tomahawk (Aberdeen Angus)",
+    "Bistecca Tomahawk (Aberdeen Angus)",
+    "战斧牛排（阿伯丁安格斯）"
+  ],
+  "Approx. 1 kg · 3 sides and 3 sauces of your choice": [
+    "Aprox. 1 kg · 3 guarniciones y 3 salsas a elegir",
+    "Circa 1 kg · 3 contorni e 3 salse a scelta",
+    "约 1 千克 · 可选 3 份配菜及 3 份酱汁"
+  ],
+  "Parillada for 2": [
+    "Parrillada para 2 personas",
+    "Grigliata per 2 persone",
+    "双人烤肉拼盘"
+  ],
+  "Sirloin, duck breast, lamb cutlets · 3 sauces and 3 sides": [
+    "Lomo, magret de pato y chuletas de cordero · 3 salsas y 3 guarniciones",
+    "Controfiletto, petto d’anatra e costolette d’agnello · 3 salse e 3 contorni",
+    "西冷、鸭胸、羊排 · 3 份酱汁及 3 份配菜"
+  ],
+  "Parillada for 3": [
+    "Parrillada para 3 personas",
+    "Grigliata per 3 persone",
+    "三人烤肉拼盘"
+  ],
+  "Sirloin, duck breast, lamb cutlets, chicken · 4 sauces and 4 sides": [
+    "Lomo, magret de pato, chuletas de cordero y pollo · 4 salsas y 4 guarniciones",
+    "Controfiletto, petto d’anatra, costolette d’agnello e pollo · 4 salse e 4 contorni",
+    "西冷、鸭胸、羊排、鸡肉 · 4 份酱汁及 4 份配菜"
+  ],
+  "Parillada for 4": [
+    "Parrillada para 4 personas",
+    "Grigliata per 4 persone",
+    "四人烤肉拼盘"
+  ],
+  "Sirloin, duck breast, lamb cutlets, chicken, hanger steak · 5 sauces and 5 sides": [
+    "Lomo, magret de pato, chuletas de cordero, pollo y onglet · 5 salsas y 5 guarniciones",
+    "Controfiletto, petto d’anatra, costolette d’agnello, pollo e lombatello · 5 salse e 5 contorni",
+    "西冷、鸭胸、羊排、鸡肉、横膈膜牛排 · 5 份酱汁及 5 份配菜"
+  ],
+  "Parillada for 5": [
+    "Parrillada para 5 personas",
+    "Grigliata per 5 persone",
+    "五人烤肉拼盘"
+  ],
+  "Sirloin, duck breast, lamb cutlets, beef fillet, chicken · 6 sauces and 6 sides": [
+    "Lomo, magret de pato, chuletas de cordero, solomillo y pollo · 6 salsas y 6 guarniciones",
+    "Controfiletto, petto d’anatra, costolette d’agnello, filetto e pollo · 6 salse e 6 contorni",
+    "西冷、鸭胸、羊排、菲力、鸡肉 · 6 份酱汁及 6 份配菜"
+  ],
+  "Italian-style veal sausages": [
+    "Salchichas de ternera a la italiana",
+    "Salsicce di vitello all’italiana",
+    "意式小牛肉香肠"
+  ],
+  "Approx. 200 g · Meltingly soft, golden over the embers": [
+    "Aprox. 200 g · Tiernas por dentro y doradas a la brasa",
+    "Circa 200 g · Morbide al cuore, dorate alla brace",
+    "约 200 克 · 内里柔嫩，炭火烤至金黄"
+  ],
+  "Approx. 300 g · Slow-cooked with smoky flavours": [
+    "Aprox. 300 g · Cocción lenta y sabores ahumados",
+    "Circa 300 g · Cottura lenta e aromi affumicati",
+    "约 300 克 · 慢火烹调，烟熏风味"
+  ],
+  "Slow-cooked lamb shank": [
+    "Jarrete de cordero confitado",
+    "Stinco d’agnello confit",
+    "慢炖羊小腿"
+  ],
+  "1 piece · Meltingly tender, reduced jus": [
+    "1 pieza · Meloso, con jugo reducido",
+    "1 pezzo · Morbidissimo, con fondo ridotto",
+    "1 份 · 软嫩，配浓缩肉汁"
+  ],
+  "Veal cutlet Milanese": [
+    "Chuleta de ternera a la milanesa",
+    "Cotoletta di vitello alla milanese",
+    "米兰式小牛排"
+  ],
+  "Breaded veal cutlet, golden and crisp, tender at heart": [
+    "Chuleta de ternera empanada, dorada y crujiente, tierna por dentro",
+    "Cotoletta di vitello impanata, dorata e croccante, tenera al cuore",
+    "裹面包糠小牛排，外皮金黄酥脆，内里鲜嫩"
+  ],
+  "Homemade cordon bleu": [
+    "Cordon bleu casero",
+    "Cordon bleu della casa",
+    "自制蓝带肉排"
+  ],
+  "Crisp and meltingly tender": [
+    "Crujiente y meloso",
+    "Croccante e fondente",
+    "外酥内嫩"
+  ],
+  "Tournedos Rossini": [
+    "Tournedos Rossini",
+    "Tournedos Rossini",
+    "罗西尼牛柳"
+  ],
+  "Approx. 220 g · Beef fillet and foie gras": [
+    "Aprox. 220 g · Solomillo de ternera y foie gras",
+    "Circa 220 g · Filetto di manzo e foie gras",
+    "约 220 克 · 牛柳配肥肝酱"
+  ],
+  "1/4 grilled free-range chicken": [
+    "1/4 de pollo de corral a la parrilla",
+    "1/4 di pollo ruspante alla griglia",
+    "四分之一只烤散养鸡"
+  ],
+  "Herb-marinated, mustard sauce": [
+    "Marinado con hierbas, salsa de mostaza",
+    "Marinato alle erbe, salsa alla senape",
+    "香草腌制，配芥末酱"
+  ],
+  "Wagyu carpaccio": [
+    "Carpaccio de wagyu",
+    "Carpaccio di Wagyu",
+    "和牛生肉薄片"
+  ],
+  "Finely sliced and served fresh, so you can enjoy the fineness of its marbling": [
+    "Cortado en finas lonchas y servido fresco para apreciar su delicado veteado",
+    "Tagliato finemente e servito fresco per apprezzarne la delicata marezzatura",
+    "鲜切薄片，尽享细腻油花"
+  ],
+  "Wagyu tacos": [
+    "Tacos de wagyu",
+    "Tacos di Wagyu",
+    "和牛塔可"
+  ],
+  "Wagyu strips, creamy avocado, dynamite sauce": [
+    "Tiras de wagyu, aguacate cremoso y salsa dynamite",
+    "Straccetti di Wagyu, avocado cremoso e salsa dynamite",
+    "和牛肉条、绵软牛油果、Dynamite 酱"
+  ],
+  "Wagyu sirloin steak 250 g": [
+    "Lomo de wagyu 250 g",
+    "Controfiletto di Wagyu 250 g",
+    "和牛西冷牛排 250 克"
+  ],
+  "Fine marbling, seared over the embers": [
+    "Veteado fino, sellado a la brasa",
+    "Marezzatura fine, scottato alla brace",
+    "细腻油花，炭火香煎"
+  ],
+  "Wagyu ribeye steak 250 g": [
+    "Entrecot de wagyu 250 g",
+    "Entrecôte di Wagyu 250 g",
+    "和牛眼肉牛排 250 克"
+  ],
+  "Generous marbling, pink centre": [
+    "Veteado abundante, centro rosado",
+    "Marezzatura generosa, cuore rosato",
+    "油花丰富，内里粉红"
+  ],
+  "All-chocolate cake": [
+    "Tarta de chocolate",
+    "Torta al cioccolato",
+    "浓巧克力蛋糕"
+  ],
+  "Chocolate cake, vanilla cream, vanilla ice cream": [
+    "Tarta de chocolate, crema de vainilla y helado de vainilla",
+    "Torta al cioccolato, crema alla vaniglia e gelato alla vaniglia",
+    "巧克力蛋糕、香草奶油、香草冰淇淋"
+  ],
+  "Crème brûlée": [
+    "Crème brûlée",
+    "Crème brûlée",
+    "法式焦糖布丁"
+  ],
+  "Crème brûlée, vanilla cream, red berries": [
+    "Crème brûlée, crema de vainilla y frutos rojos",
+    "Crème brûlée, crema alla vaniglia e frutti rossi",
+    "焦糖布丁、香草奶油、红色浆果"
+  ],
+  "Profiteroles": [
+    "Profiteroles",
+    "Profiteroles",
+    "巧克力冰淇淋泡芙"
+  ],
+  "Choux buns filled with vanilla ice cream, crunchy chocolate, generously topped with hot chocolate": [
+    "Profiteroles rellenos de helado de vainilla, chocolate crujiente y abundante chocolate caliente",
+    "Bignè ripieni di gelato alla vaniglia, cioccolato croccante e una generosa colata di cioccolato caldo",
+    "香草冰淇淋夹心泡芙、脆巧克力，淋上浓郁热巧克力酱"
+  ],
+  "Lemon meringue tart": [
+    "Tarta de limón y merengue",
+    "Crostata al limone meringata",
+    "柠檬蛋白霜挞"
+  ],
+  "Tangy lemon cream, shortcrust pastry": [
+    "Crema de limón ácida, masa sablé",
+    "Crema al limone acidula, pasta frolla",
+    "酸香柠檬奶油、酥皮挞底"
+  ],
+  "Trompe-l’œil": [
+    "Postre trampantojo",
+    "Dolce trompe-l’œil",
+    "仿真造型甜点"
+  ],
+  "Frozen lemon": [
+    "Limón helado",
+    "Limone gelato",
+    "柠檬冰霜"
+  ],
+  "Tarte tatin": [
+    "Tarta tatin",
+    "Tarte tatin",
+    "法式反烤苹果挞"
+  ],
+  "Served warm with a scoop of ice cream, salted butter caramel and hazelnut shards": [
+    "Servida templada con una bola de helado, caramelo de mantequilla salada y avellanas troceadas",
+    "Servita tiepida con una pallina di gelato, caramello al burro salato e granella di nocciole",
+    "温热上桌，配冰淇淋、海盐黄油焦糖及榛子碎"
+  ],
+  "Homemade chocolate mousse": [
+    "Mousse de chocolate casera",
+    "Mousse al cioccolato della casa",
+    "自制巧克力慕斯"
+  ],
+  "Intense chocolate mousse, light and silky, crunchy chocolate shards": [
+    "Mousse de chocolate intenso, ligera y cremosa, con trocitos de chocolate crujiente",
+    "Mousse al cioccolato intenso, leggera e vellutata, con scaglie di cioccolato croccante",
+    "浓郁巧克力慕斯，轻盈丝滑，搭配脆巧克力碎"
+  ],
+  "Signature set menu": [
+    "Fórmula Signature",
+    "Formula Signature",
+    "招牌套餐"
+  ],
+  "One sweet or savoury dish + a hot drink (tea, espresso or café crème) + orange juice or lemonade.": [
+    "Un plato dulce o salado + una bebida caliente (té, espresso o café con leche) + un zumo de naranja o una limonada.",
+    "Un piatto dolce o salato + una bevanda calda (tè, espresso o caffè latte) + succo d’arancia o limonata.",
+    "一份甜味或咸味餐点 + 一杯热饮（茶、浓缩咖啡或牛奶咖啡）+ 橙汁或柠檬饮"
+  ],
+  "Premium set menu": [
+    "Fórmula Premium",
+    "Formula Premium",
+    "尊享套餐"
+  ],
+  "One sweet dish + one savoury dish + a hot drink of your choice + orange juice or lemonade.": [
+    "Un plato dulce + un plato salado + una bebida caliente a elegir + un zumo de naranja o una limonada.",
+    "Un piatto dolce + un piatto salato + una bevanda calda a scelta + succo d’arancia o limonata.",
+    "一份甜味餐点 + 一份咸味餐点 + 自选热饮 + 橙汁或柠檬饮"
+  ],
+  "Matcha Latte": [
+    "Latte de matcha",
+    "Latte al matcha",
+    "抹茶拿铁"
+  ],
+  "Strawberry Matcha": [
+    "Matcha con fresa",
+    "Matcha alla fragola",
+    "草莓抹茶"
+  ],
+  "Coconut Matcha": [
+    "Matcha con coco",
+    "Matcha al cocco",
+    "椰香抹茶"
+  ],
+  "Mango Matcha": [
+    "Matcha con mango",
+    "Matcha al mango",
+    "芒果抹茶"
+  ],
+  "Matcha Tonic (iced)": [
+    "Matcha Tonic (frío)",
+    "Matcha Tonic (freddo)",
+    "冰抹茶汤力"
+  ],
+  "Ube Latte": [
+    "Latte de ube",
+    "Latte all’ube",
+    "紫薯拿铁"
+  ],
+  "Rose Latte": [
+    "Latte de rosa",
+    "Latte alla rosa",
+    "玫瑰拿铁"
+  ],
+  "Pistachio Latte": [
+    "Latte de pistacho",
+    "Latte al pistacchio",
+    "开心果拿铁"
+  ],
+  "Espresso": [
+    "Espresso",
+    "Espresso",
+    "浓缩咖啡"
+  ],
+  "Double Espresso": [
+    "Espresso doble",
+    "Doppio espresso",
+    "双份浓缩咖啡"
+  ],
+  "Long coffee": [
+    "Café largo",
+    "Caffè lungo",
+    "长萃咖啡"
+  ],
+  "Cappuccino": [
+    "Capuchino",
+    "Cappuccino",
+    "卡布奇诺"
+  ],
+  "Café crème": [
+    "Café con leche",
+    "Caffè latte",
+    "牛奶咖啡"
+  ],
+  "Tea": [
+    "Té",
+    "Tè",
+    "茶"
+  ],
+  "Black, green or berry": [
+    "Negro, verde o frutos rojos",
+    "Nero, verde o ai frutti rossi",
+    "红茶、绿茶或红色浆果茶"
+  ],
+  "Herbal tea": [
+    "Infusión",
+    "Tisana",
+    "花草茶"
+  ],
+  "Verbena, mint or chamomile": [
+    "Verbena, menta o manzanilla",
+    "Verbena, menta o camomilla",
+    "马鞭草、薄荷或洋甘菊"
+  ],
+  "Hot chocolate": [
+    "Chocolate caliente",
+    "Cioccolata calda",
+    "热巧克力"
+  ],
+  "Pepsi / Pepsi Max": [
+    "Pepsi / Pepsi Max",
+    "Pepsi / Pepsi Max",
+    "百事可乐 / 百事无糖可乐"
+  ],
+  "Phénix Lemonade": [
+    "Limonada Phénix",
+    "Limonata Phénix",
+    "Phénix 柠檬汽水"
+  ],
+  "Schweppes Citrus / Tonic": [
+    "Schweppes cítricos / tónica",
+    "Schweppes agrumi / tonica",
+    "怡泉柑橘汽水 / 汤力水"
+  ],
+  "Orangina": [
+    "Orangina",
+    "Orangina",
+    "Orangina 橙味汽水"
+  ],
+  "Oasis Tropical": [
+    "Oasis Tropical",
+    "Oasis Tropical",
+    "Oasis 热带水果饮料"
+  ],
+  "Fuze Tea": [
+    "Fuze Tea",
+    "Fuze Tea",
+    "Fuze 冰茶"
+  ],
+  "Homemade lemonade": [
+    "Limonada casera",
+    "Limonata della casa",
+    "自制柠檬饮"
+  ],
+  "Orange juice": [
+    "Zumo de naranja",
+    "Succo d’arancia",
+    "橙汁"
+  ],
+  "Artisan apple juice": [
+    "Zumo de manzana artesanal",
+    "Succo di mela artigianale",
+    "手工苹果汁"
+  ],
+  "Pago": [
+    "Pago",
+    "Pago",
+    "Pago 果汁"
+  ],
+  "Apricot, ACE, strawberry or pineapple": [
+    "Albaricoque, ACE, fresa o piña",
+    "Albicocca, ACE, fragola o ananas",
+    "杏、ACE 混合果汁、草莓或菠萝"
+  ],
+  "La Bonne Mère": [
+    "La Bonne Mère",
+    "La Bonne Mère",
+    "La Bonne Mère"
+  ],
+  "Amaretto 0.0, pineapple, vanilla, lime": [
+    "Amaretto 0.0, piña, vainilla y lima",
+    "Amaretto 0.0, ananas, vaniglia e lime",
+    "无酒精杏仁风味饮、菠萝、香草、青柠"
+  ],
+  "Hibiscus Kiss": [
+    "Hibiscus Kiss",
+    "Hibiscus Kiss",
+    "Hibiscus Kiss 洛神之吻"
+  ],
+  "Hibiscus flower, citrus, mint": [
+    "Flor de hibisco, cítricos y menta",
+    "Fiore d’ibisco, agrumi e menta",
+    "洛神花、柑橘、薄荷"
+  ],
+  "Jardins Nocturnes": [
+    "Jardins Nocturnes",
+    "Jardins Nocturnes",
+    "Jardins Nocturnes 夜之花园"
+  ],
+  "Gin 0.0, cucumber, lavender, lemon": [
+    "Ginebra 0.0, pepino, lavanda y limón",
+    "Gin 0.0, cetriolo, lavanda e limone",
+    "无酒精金酒、黄瓜、薰衣草、柠檬"
+  ],
+  "Paradis Rose": [
+    "Paradis Rose",
+    "Paradis Rose",
+    "Paradis Rose 玫瑰天堂"
+  ],
+  "Cranberry, rose, vanilla, candyfloss": [
+    "Arándano rojo, rosa, vainilla y algodón de azúcar",
+    "Mirtillo rosso, rosa, vaniglia e zucchero filato",
+    "蔓越莓、玫瑰、香草、棉花糖"
+  ],
+  "Le Pagnol": [
+    "Le Pagnol",
+    "Le Pagnol",
+    "Le Pagnol"
+  ],
+  "Pineapple, passion fruit, raspberry, mango": [
+    "Piña, maracuyá, frambuesa y mango",
+    "Ananas, frutto della passione, lampone e mango",
+    "菠萝、百香果、覆盆子、芒果"
+  ],
+  "Ginger Glow": [
+    "Ginger Glow",
+    "Ginger Glow",
+    "Ginger Glow 姜香微光"
+  ],
+  "Fresh ginger infusion": [
+    "Infusión de jengibre fresco",
+    "Infuso di zenzero fresco",
+    "鲜姜浸饮"
+  ],
+  "Pink Citronnade Splash": [
+    "Pink Citronnade Splash",
+    "Pink Citronnade Splash",
+    "粉红柠檬特饮"
+  ],
+  "Homemade lemonade, grenadine": [
+    "Limonada casera y granadina",
+    "Limonata della casa e granatina",
+    "自制柠檬汽水、红石榴糖浆"
+  ],
+  "Bleu Marin": [
+    "Bleu Marin",
+    "Bleu Marin",
+    "Bleu Marin 海蓝"
+  ],
+  "Curaçao, sparkling lemonade, mint": [
+    "Curaçao, limonada con gas y menta",
+    "Curaçao, limonata frizzante e menta",
+    "库拉索风味饮、柠檬汽水、薄荷"
+  ],
+  "Saint-Barth": [
+    "Saint-Barth",
+    "Saint-Barth",
+    "Saint-Barth"
+  ],
+  "Pineapple, coconut, vanilla": [
+    "Piña, coco y vainilla",
+    "Ananas, cocco e vaniglia",
+    "菠萝、椰子、香草"
+  ],
+  "Signature Mojito": [
+    "Mojito de la casa",
+    "Mojito della casa",
+    "招牌莫吉托"
+  ],
+  "Mint, lime · Classic, strawberry or passion fruit": [
+    "Menta, lima · Clásico, fresa o maracuyá",
+    "Menta, lime · Classico, fragola o frutto della passione",
+    "薄荷、青柠 · 经典、草莓或百香果"
+  ],
+  "Sides": [
+    "Guarniciones",
+    "Contorni",
+    "配菜"
+  ],
+  "Homemade sauces": [
+    "Salsas caseras",
+    "Salse della casa",
+    "自制酱汁"
+  ],
+  "Homemade fries": [
+    "Patatas fritas caseras",
+    "Patatine fritte della casa",
+    "自制薯条"
+  ],
+  "Creamed spinach": [
+    "Espinacas a la crema",
+    "Spinaci alla panna",
+    "奶油菠菜"
+  ],
+  "Truffle mashed potatoes (+€5)": [
+    "Puré de patatas trufado (+5 €)",
+    "Purè al tartufo (+5 €)",
+    "松露土豆泥（+5 €）"
+  ],
+  "Grilled vegetables": [
+    "Verduras",
+    "Verdure",
+    "蔬菜"
+  ],
+  "Mashed potatoes": [
+    "Puré de patatas",
+    "Purè di patate",
+    "土豆泥"
+  ],
+  "Provençal tomatoes": [
+    "Tomates a la provenzal",
+    "Pomodori alla provenzale",
+    "普罗旺斯番茄"
+  ],
+  "Potato gratin": [
+    "Gratinado de patatas",
+    "Gratin di patate",
+    "奶油焗土豆"
+  ],
+  "Baby leaf salad": [
+    "Ensalada de brotes tiernos",
+    "Insalata di misticanza",
+    "嫩叶生菜沙拉"
+  ],
+  "Rice": [
+    "Arroz",
+    "Riso",
+    "米饭"
+  ],
+  "Pepper": [
+    "Pimienta",
+    "Pepe",
+    "胡椒酱"
+  ],
+  "Rich meat jus": [
+    "Jugo de carne reducido",
+    "Fondo di carne ristretto",
+    "浓缩肉汁"
+  ],
+  "Tartare": [
+    "Tártara",
+    "Tartara",
+    "塔塔酱"
+  ],
+  "Cheese cream": [
+    "Crema de queso",
+    "Crema di formaggio",
+    "奶酪奶油酱"
+  ],
+  "Smoked chipotle": [
+    "Chipotle ahumado",
+    "Chipotle affumicato",
+    "烟熏墨西哥辣椒酱"
+  ],
+  "Mushroom": [
+    "Setas",
+    "Funghi",
+    "蘑菇酱"
+  ],
+  "Roquefort": [
+    "Roquefort",
+    "Roquefort",
+    "洛克福蓝纹奶酪酱"
+  ],
+  "Truffle sauce (+€4)": [
+    "Salsa de trufa (+4 €)",
+    "Salsa al tartufo (+4 €)",
+    "松露酱（+4 €）"
+  ],
+  "Lemon jalapeño": [
+    "Jalapeño y limón",
+    "Jalapeño e limone",
+    "柠檬墨西哥青椒酱"
+  ]
+}

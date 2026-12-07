@@ -17,3 +17,7 @@ Pour utiliser également `reservation.beefhouse-marseille.fr`, rattacher ce doma
 L’API autorise les origines de production `menu.beefhouse-marseille.fr`, `reservation.beefhouse-marseille.fr` et `menubeefhouse.vercel.app`. D’autres origines exactes peuvent être configurées uniquement sur le serveur avec `RESERVATIONS_PUBLIC_ORIGINS` ; aucune autorisation générale pour les domaines de prévisualisation.
 
 Les réservations en ligne restent fermées jusqu’à leur activation dans les réglages du pointage. L’envoi automatique d’e-mails n’est pas configuré ; l’équipe doit contacter les clients pour confirmer leur demande.
+
+## Séparation des domaines
+
+Le menu conserve son affichage précédent, sans lien de réservation. Les URL /reservation/ sur les autres hôtes redirigent vers https://reservation.beefhouse-marseille.fr/. Les fichiers restent dans ce dépôt, mais les réservations sont destinées uniquement au sous-domaine dédié. Le DNS de ce sous-domaine doit pointer sur le projet Vercel.

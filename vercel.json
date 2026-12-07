@@ -14,12 +14,38 @@
       "destination": "/reservation/index.html"
     },
     {
-      "source": "/reservation",
-      "destination": "/reservation/index.html"
+      "source": "/confidentialite.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "destination": "/reservation/confidentialite.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/reservation/confidentialite.html",
+      "missing": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "destination": "https://reservation.beefhouse-marseille.fr/confidentialite.html",
+      "permanent": false
     },
     {
-      "source": "/reservation/",
-      "destination": "/reservation/index.html"
+      "source": "/reservation/:path*",
+      "missing": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "destination": "https://reservation.beefhouse-marseille.fr/",
+      "permanent": false
     }
   ]
 }

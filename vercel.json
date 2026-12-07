@@ -2,50 +2,55 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "reservation.beefhouse-marseille.fr"
-        }
-      ],
-      "destination": "/reservation/index.html"
-    },
-    {
-      "source": "/confidentialite.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "reservation.beefhouse-marseille.fr"
-        }
-      ],
-      "destination": "/reservation/confidentialite.html"
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/reservation/confidentialite.html",
+      "src": "^/reservation/confidentialite(?:\\.html)?/?$",
       "missing": [
         {
           "type": "host",
           "value": "reservation.beefhouse-marseille.fr"
         }
       ],
-      "destination": "https://reservation.beefhouse-marseille.fr/confidentialite.html",
-      "permanent": false
+      "status": 307,
+      "headers": {
+        "Location": "https://reservation.beefhouse-marseille.fr/confidentialite.html"
+      }
     },
     {
-      "source": "/reservation/:path*",
+      "src": "^/reservation(?:/.*)?$",
       "missing": [
         {
           "type": "host",
           "value": "reservation.beefhouse-marseille.fr"
         }
       ],
-      "destination": "https://reservation.beefhouse-marseille.fr/",
-      "permanent": false
+      "status": 307,
+      "headers": {
+        "Location": "https://reservation.beefhouse-marseille.fr/"
+      }
+    },
+    {
+      "src": "^/(?:index\\.html)?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "dest": "/reservation/index.html"
+    },
+    {
+      "src": "^/confidentialite(?:\\.html)?/?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "dest": "/reservation/confidentialite.html"
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }

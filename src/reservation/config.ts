@@ -1,4 +1,4 @@
-export const initialSettings = { enabled:false, maxGuests:8, capacity:40, daysAhead:60, leadHours:2, notificationEmail:'', privacyContact:'', slotsByDay:[[],[],[],[],[],[],[]] as string[][] };
+export const initialSettings = { events:[] as {id:string;name:string;date:string}[], enabled:false, maxGuests:8, capacity:40, daysAhead:60, leadHours:2, notificationEmail:'', privacyContact:'', slotsByDay:[[],[],[],[],[],[],[]] as string[][] };
 export type Settings = typeof initialSettings;
 export function parisNow(){ return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()); }
 export function validSlot(s:Settings,date:string,time:string,guests:number){

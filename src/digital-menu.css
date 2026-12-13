@@ -11,5 +11,16 @@ footer{background:var(--wine);color:var(--cream);padding:40px max(6%,24px);displ
 
 .availability-note{display:inline-block;margin:0 0 12px;padding:10px 15px;border:1px solid var(--wine);color:var(--wine);font-size:12px;font-weight:600;line-height:1.5;letter-spacing:.025em}
 
-/* Five languages: dedicated row avoids overlap with the centred logo. */
+/* Menu languages: dedicated row avoids overlap with the centred logo. */
 .masthead{padding-bottom:72px}.language{right:auto;left:50%;bottom:10px;transform:translateX(-50%);gap:10px;white-space:nowrap}.language button{min-width:44px;font-size:13px}.language button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}html[lang="zh-Hans"] .dish h3,html[lang="zh-Hans"] .category-heading h2{font-family:Arial,"Microsoft YaHei","PingFang SC",sans-serif}@media(max-width:760px){.masthead{padding-bottom:68px;justify-content:center}.language{right:auto;gap:6px;bottom:7px}.language button{padding:10px 6px}}
+.language{width:min(410px,100%);justify-content:center;gap:clamp(0px,1vw,8px)}
+.language button{min-width:0;flex:1;padding-inline:1px}
+.language [lang=ar]{font:16px Arial,sans-serif;flex:1.35}
+:lang(ar) .eyebrow,:lang(ar) figcaption,:lang(ar) .availability-note{letter-spacing:normal}
+html[dir=rtl] :is(h1,h2,h3,.dish p,.intro-line,.eyebrow,nav a,.search input,.availability-note,figcaption,.extras-card li){font-family:Tahoma,Arial,sans-serif;line-height:1.55}
+html[dir=rtl] :is(.eyebrow,figcaption,nav a){font-size:14px}
+html[dir=rtl] .intro figcaption{left:auto;right:22px}
+html[dir=rtl] .location{text-align:right}
+html[dir=rtl] .category-heading i{margin:0 10px 0 0}
+html[lang=el] :is(.dish h3,.category-heading h2,.extras-card h3){overflow-wrap:anywhere}
+@media(max-width:415px){.language{gap:0;padding-inline:4px}.language button{font-size:12px}.language [lang=ar]{font-size:15px}}

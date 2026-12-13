@@ -2,906 +2,1268 @@
   "Cold starters & salads": [
     "Entrantes fríos y ensaladas",
     "Antipasti freddi e insalate",
-    "冷盘与沙拉"
+    "冷盘与沙拉",
+    "مقبلات باردة وسلطات",
+    "Κρύα ορεκτικά και σαλάτες"
   ],
   "Cold starters": [
     "Entrantes fríos",
     "Antipasti freddi",
-    "冷盘"
+    "冷盘",
+    "مقبلات باردة",
+    "Κρύα ορεκτικά"
   ],
   "Hot starters": [
     "Entrantes calientes",
     "Antipasti caldi",
-    "热前菜"
+    "热前菜",
+    "مقبلات ساخنة",
+    "Ζεστά ορεκτικά"
   ],
   "Butcher’s cuts": [
     "Cortes de carne",
     "Tagli del macellaio",
-    "精选肉排"
+    "精选肉排",
+    "قطع اللحم المختارة",
+    "Εκλεκτές κοπές"
   ],
   "Cuts & sharing platters": [
     "Cortes y tablas para compartir",
     "Tagli e grigliate da condividere",
-    "分享肉排与拼盘"
+    "分享肉排与拼盘",
+    "قطع لحم وأطباق للمشاركة",
+    "Κοπές και πιατέλες για τη μέση"
   ],
   "To share": [
     "Para compartir",
     "Da condividere",
-    "分享拼盘"
+    "分享拼盘",
+    "للمشاركة",
+    "Για τη μέση"
   ],
   "Signature dishes": [
     "Platos de la casa",
     "Piatti della casa",
-    "招牌菜"
+    "招牌菜",
+    "أطباقنا المميزة",
+    "Σπεσιαλιτέ του σπιτιού"
   ],
   "Signatures": [
     "Especialidades",
     "Specialità",
-    "招牌菜"
+    "招牌菜",
+    "أطباق مميزة",
+    "Σπεσιαλιτέ"
   ],
   "Wagyu": [
     "Wagyu",
     "Wagyu",
-    "和牛"
+    "和牛",
+    "واغيو",
+    "Wagyu"
   ],
   "Desserts": [
     "Postres",
     "Dolci",
-    "甜点"
+    "甜点",
+    "الحلويات",
+    "Επιδόρπια"
   ],
   "Brunch": [
     "Brunch",
     "Brunch",
-    "早午餐"
+    "早午餐",
+    "برنش",
+    "Μπραντς"
   ],
   "Available on weekends only": [
     "Disponible solo los fines de semana",
     "Disponibile solo nel fine settimana",
-    "仅限周末供应"
+    "仅限周末供应",
+    "متوفر أيام السبت والأحد فقط",
+    "Διαθέσιμο μόνο τα Σαββατοκύριακα"
   ],
   "Signature lattes": [
     "Lattes de la casa",
     "Latte speciali della casa",
-    "招牌拿铁"
+    "招牌拿铁",
+    "مشروبات اللاتيه المميزة",
+    "Ξεχωριστά λάτε"
   ],
   "Lattes": [
     "Lattes",
     "Latte speciali",
-    "拿铁"
+    "拿铁",
+    "لاتيه",
+    "Λάτε"
   ],
   "Hot or iced · Matcha Tonic served iced": [
     "Caliente o frío · Matcha Tonic servido frío",
     "Caldo o freddo · Matcha Tonic servito freddo",
-    "可选热饮或冰饮 · 抹茶汤力仅供应冰饮"
+    "可选热饮或冰饮 · 抹茶汤力仅供应冰饮",
+    "ساخن أو مثلج · يُقدّم الماتشا تونيك مثلجًا",
+    "Ζεστά ή κρύα · Το μάτσα τόνικ σερβίρεται με πάγο"
   ],
   "Hot drinks": [
     "Bebidas calientes",
     "Bevande calde",
-    "热饮"
+    "热饮",
+    "مشروبات ساخنة",
+    "Ζεστά ροφήματα"
   ],
   "Cold drinks": [
     "Bebidas frías",
     "Bevande fredde",
-    "冷饮"
+    "冷饮",
+    "مشروبات باردة",
+    "Κρύα ποτά"
   ],
   "Mocktails": [
     "Cócteles sin alcohol",
     "Cocktail analcolici",
-    "无酒精鸡尾酒"
+    "无酒精鸡尾酒",
+    "كوكتيلات بدون كحول",
+    "Κοκτέιλ χωρίς αλκοόλ"
   ],
   "Duck foie gras": [
     "Foie gras de pato",
     "Foie gras d’anatra",
-    "鸭肝酱"
+    "鸭肝酱",
+    "فوا غرا البط",
+    "Φουά γκρα πάπιας"
   ],
   "Fig chutney, brioche bread": [
     "Chutney de higos, pan brioche",
     "Chutney di fichi, pane brioche",
-    "无花果酸甜酱、布里欧修面包"
+    "无花果酸甜酱、布里欧修面包",
+    "تشاتني التين وخبز البريوش",
+    "Τσάτνεϊ σύκου και ψωμί μπριός"
   ],
   "Classic beef carpaccio": [
     "Carpaccio clásico de ternera",
     "Carpaccio di manzo classico",
-    "经典生牛肉薄片"
+    "经典生牛肉薄片",
+    "كارباتشيو اللحم البقري الكلاسيكي",
+    "Κλασικό μοσχαρίσιο καρπάτσιο"
   ],
   "Beef, parmesan, rocket, capers. Burrata supplement +€5": [
     "Ternera, parmesano, rúcula y alcaparras. Extra de burrata +5 €",
     "Manzo, parmigiano, rucola e capperi. Aggiunta di burrata +5 €",
-    "牛肉、帕尔马干酪、芝麻菜、刺山柑。加布拉塔奶酪 +5 €"
+    "牛肉、帕尔马干酪、芝麻菜、刺山柑。加布拉塔奶酪 +5 €",
+    "لحم بقري، بارميزان، جرجير وكبّر. إضافة بوراتا مقابل 5 €",
+    "Μοσχάρι, παρμεζάνα, ρόκα και κάπαρη. Προσθήκη μπουράτας +5 €"
   ],
   "Caesar salad with free-range chicken": [
     "Ensalada César con pollo de corral",
     "Insalata Caesar con pollo ruspante",
-    "散养鸡肉凯撒沙拉"
+    "散养鸡肉凯撒沙拉",
+    "سلطة سيزر بالدجاج البلدي",
+    "Σαλάτα Καίσαρα με κοτόπουλο ελευθέρας βοσκής"
   ],
   "Romaine, free-range chicken, anchovies, parmesan, croutons, soft-boiled egg": [
     "Lechuga romana, pollo de corral, anchoas, parmesano, picatostes y huevo mollet",
     "Lattuga romana, pollo ruspante, acciughe, parmigiano, crostini e uovo morbido",
-    "罗马生菜、散养鸡肉、凤尾鱼、帕尔马干酪、面包丁、溏心蛋"
+    "罗马生菜、散养鸡肉、凤尾鱼、帕尔马干酪、面包丁、溏心蛋",
+    "خس روماني، دجاج بلدي، أنشوجة، بارميزان، مكعبات خبز محمّص وبيض نصف مسلوق",
+    "Μαρούλι ρομάνα, κοτόπουλο ελευθέρας βοσκής, αντσούγιες, παρμεζάνα, κρουτόν και μελάτο αυγό"
   ],
   "Beef House salad": [
     "Ensalada Beef House",
     "Insalata Beef House",
-    "Beef House 招牌沙拉"
+    "Beef House 招牌沙拉",
+    "سلطة بيف هاوس",
+    "Σαλάτα Beef House"
   ],
   "Grilled beef, comté, baby leaves, cherry tomatoes, pickled red onions, croutons": [
     "Ternera a la parrilla, comté, brotes tiernos, tomates cherry, cebolla roja encurtida y picatostes",
     "Manzo alla griglia, comté, misticanza, pomodorini, cipolla rossa sottaceto e crostini",
-    "烤牛肉、孔泰奶酪、嫩叶生菜、樱桃番茄、腌红洋葱、面包丁"
+    "烤牛肉、孔泰奶酪、嫩叶生菜、樱桃番茄、腌红洋葱、面包丁",
+    "لحم بقري مشوي، جبن كونتيه، أوراق سلطة طرية، طماطم كرزية، بصل أحمر مخلل ومكعبات خبز محمّص",
+    "Ψητό μοσχάρι, τυρί Κοντέ, τρυφερά φύλλα σαλάτας, ντοματίνια, κόκκινο κρεμμύδι τουρσί και κρουτόν"
   ],
   "Grilled bone marrow": [
     "Tuétano a la parrilla",
     "Midollo alla griglia",
-    "烤牛骨髓"
+    "烤牛骨髓",
+    "نخاع العظم المشوي",
+    "Ψητό μεδούλι"
   ],
   "Fleur de sel, parsley, toasted bread": [
     "Flor de sal, perejil y pan tostado",
     "Fior di sale, prezzemolo e pane tostato",
-    "盐之花、欧芹、烤面包"
+    "盐之花、欧芹、烤面包",
+    "زهرة الملح، بقدونس وخبز محمّص",
+    "Ανθός αλατιού, μαϊντανός και φρυγανισμένο ψωμί"
   ],
   "Oven-roasted camembert": [
     "Camembert al horno",
     "Camembert al forno",
-    "烤卡芒贝尔奶酪"
+    "烤卡芒贝尔奶酪",
+    "جبن كامامبير بالفرن",
+    "Καμαμπέρ στον φούρνο"
   ],
   "Baby leaves, honey, thyme, toast with wild garlic": [
     "Brotes tiernos, miel, tomillo y tostadas con ajo silvestre",
     "Misticanza, miele, timo e pane tostato all’aglio orsino",
-    "嫩叶生菜、蜂蜜、百里香、熊葱烤面包"
+    "嫩叶生菜、蜂蜜、百里香、熊葱烤面包",
+    "أوراق سلطة طرية، عسل، زعتر وخبز محمّص بالثوم البري",
+    "Τρυφερά φύλλα σαλάτας, μέλι, θυμάρι και φρυγανισμένο ψωμί με άγριο σκόρδο"
   ],
   "Meat & Sushi Rice": [
     "Carne y arroz de sushi",
     "Carne e riso per sushi",
-    "牛肉寿司饭"
+    "牛肉寿司饭",
+    "لحم مع أرز السوشي",
+    "Κρέας με ρύζι για σούσι"
   ],
   "Wagyu & Sushi Rice": [
     "Wagyu y arroz de sushi",
     "Wagyu e riso per sushi",
-    "和牛寿司饭"
+    "和牛寿司饭",
+    "واغيو مع أرز السوشي",
+    "Wagyu με ρύζι για σούσι"
   ],
   "Delicate sushi rice, sweet onion confit and lightly seared Wagyu": [
     "Arroz de sushi delicado, cebolla confitada y finas tiras de wagyu ligeramente selladas",
     "Delicato riso per sushi, cipolla confit e fettine di Wagyu appena scottate",
-    "细腻寿司饭、慢炖洋葱、轻煎和牛薄片"
+    "细腻寿司饭、慢炖洋葱、轻煎和牛薄片",
+    "أرز سوشي ناعم، بصل حلو مطهو ببطء ولحم واغيو محمّر قليلًا",
+    "Λεπτό ρύζι για σούσι, γλυκό κρεμμύδι κονφί και Wagyu ελαφρώς θωρακισμένο"
   ],
   "Truffle Cecina Croc": [
     "Croc de cecina y trufa",
     "Croc con cecina e tartufo",
-    "松露风干牛肉 Croc"
+    "松露风干牛肉 Croc",
+    "كروك سيسينا بالكمأة",
+    "Κροκ με σεσίνα και τρούφα"
   ],
   "Truffle, cecina, comté": [
     "Trufa, cecina y comté",
     "Tartufo, cecina e comté",
-    "松露、西班牙风干牛肉、孔泰奶酪"
+    "松露、西班牙风干牛肉、孔泰奶酪",
+    "كمأة، لحم سيسينا مجفف وجبن كونتيه",
+    "Τρούφα, σεσίνα και τυρί Κοντέ"
   ],
   "Beef House Tacos": [
     "Tacos Beef House",
     "Tacos Beef House",
-    "Beef House 塔可"
+    "Beef House 塔可",
+    "تاكوس بيف هاوس",
+    "Τάκος Beef House"
   ],
   "Savoury beef, creamy avocado, dynamite sauce": [
     "Ternera sabrosa, aguacate cremoso y salsa dynamite",
     "Manzo saporito, avocado cremoso e salsa dynamite",
-    "鲜香牛肉、绵软牛油果、Dynamite 酱"
+    "鲜香牛肉、绵软牛油果、Dynamite 酱",
+    "لحم بقري شهي، كريمة الأفوكادو وصلصة الديناميت",
+    "Νόστιμο μοσχάρι, κρέμα αβοκάντο και σάλτσα ντάιναμαϊτ"
   ],
   "Beef cassolette": [
     "Cazuelita de ternera",
     "Tegamino di manzo",
-    "焗牛肉小锅"
+    "焗牛肉小锅",
+    "طاجن لحم بقري صغير",
+    "Μοσχάρι σε ατομικό πήλινο"
   ],
   "Smoked beef sauce, seared beef strips, melted cheddar, fried onions": [
     "Salsa de ternera ahumada, tiras de ternera selladas, cheddar fundido y cebolla frita",
     "Salsa di manzo affumicato, straccetti di manzo scottati, cheddar fuso e cipolle fritte",
-    "烟熏牛肉酱、香煎牛肉条、融化切达奶酪、炸洋葱"
+    "烟熏牛肉酱、香煎牛肉条、融化切达奶酪、炸洋葱",
+    "صلصة لحم بقري مدخن، شرائح لحم محمّرة، شيدر ذائب وبصل مقلي",
+    "Σάλτσα καπνιστού μοσχαριού, σοταρισμένες λωρίδες μοσχαριού, λιωμένο τσένταρ και τηγανητά κρεμμύδια"
   ],
   "Truffled fries basket": [
     "Cesta de patatas fritas trufadas",
     "Cestino di patatine al tartufo",
-    "松露薯条篮"
+    "松露薯条篮",
+    "سلة بطاطس مقلية بالكمأة",
+    "Καλαθάκι με τηγανητές πατάτες και τρούφα"
   ],
   "Golden fries, parmesan, a touch of truffle, drizzle of beef jus": [
     "Patatas fritas doradas, parmesano, un toque de trufa y jugo de ternera",
     "Patatine dorate, parmigiano, un tocco di tartufo e fondo di manzo",
-    "金黄薯条、帕尔马干酪、松露、牛肉原汁"
+    "金黄薯条、帕尔马干酪、松露、牛肉原汁",
+    "بطاطس ذهبية، بارميزان، لمسة كمأة وقليل من عصارة اللحم البقري",
+    "Χρυσαφένιες πατάτες, παρμεζάνα, άρωμα τρούφας και λίγος ζωμός μοσχαριού"
   ],
   "Ribeye steak": [
     "Entrecot",
     "Entrecôte",
-    "眼肉牛排"
+    "眼肉牛排",
+    "ستيك ريب آي",
+    "Μοσχαρίσιο ριμπάι"
   ],
   "Approx. 300 g · Juicy and marbled": [
     "Aprox. 300 g · Jugoso y veteado",
     "Circa 300 g · Succulenta e marezzata",
-    "约 300 克 · 多汁，油花丰富"
+    "约 300 克 · 多汁，油花丰富",
+    "حوالي 300 غ · كثير العصارة ومتداخل الدهن",
+    "Περίπου 300 γρ. · Ζουμερό με ενδομυϊκό λίπος"
   ],
   "Sirloin steak": [
     "Lomo alto deshuesado",
     "Controfiletto",
-    "西冷牛排"
+    "西冷牛排",
+    "ستيك سيرلوين",
+    "Μοσχαρίσιο κόντρα φιλέτο"
   ],
   "Approx. 300 g · Bold flavour, firm texture": [
     "Aprox. 300 g · Sabor intenso y textura firme",
     "Circa 300 g · Gusto deciso e consistenza soda",
-    "约 300 克 · 风味浓郁，口感紧实"
+    "约 300 克 · 风味浓郁，口感紧实",
+    "حوالي 300 غ · نكهة قوية وقوام متماسك",
+    "Περίπου 300 γρ. · Έντονη γεύση και σφιχτή υφή"
   ],
   "Butcher’s cut": [
     "Corte del carnicero",
     "Taglio del macellaio",
-    "主厨精选牛排"
+    "主厨精选牛排",
+    "قطعة الجزار المختارة",
+    "Κοπή του χασάπη"
   ],
   "Approx. 300 g · Tender and flavoursome": [
     "Aprox. 300 g · Tierno y sabroso",
     "Circa 300 g · Tenero e saporito",
-    "约 300 克 · 鲜嫩可口"
+    "约 300 克 · 鲜嫩可口",
+    "حوالي 300 غ · طري وغني بالنكهة",
+    "Περίπου 300 γρ. · Τρυφερό και γευστικό"
   ],
   "Hanger steak": [
     "Solomillo de pulmón (onglet)",
     "Lombatello di manzo",
-    "横膈膜牛排"
+    "横膈膜牛排",
+    "ستيك أونغليه",
+    "Μοσχαρίσιο ονγκλέ"
   ],
   "Approx. 300 g · Intense flavour, melting texture": [
     "Aprox. 300 g · Sabor intenso y textura melosa",
     "Circa 300 g · Sapore intenso e consistenza fondente",
-    "约 300 克 · 风味浓郁，口感软嫩"
+    "约 300 克 · 风味浓郁，口感软嫩",
+    "حوالي 300 غ · نكهة قوية وقوام يذوب في الفم",
+    "Περίπου 300 γρ. · Έντονη γεύση και υφή που λιώνει στο στόμα"
   ],
   "Beef fillet": [
     "Solomillo de ternera",
     "Filetto di manzo",
-    "菲力牛排"
+    "菲力牛排",
+    "فيليه لحم بقري",
+    "Μοσχαρίσιο φιλέτο"
   ],
   "Approx. 220 g · Extremely tender": [
     "Aprox. 220 g · Extraordinariamente tierno",
     "Circa 220 g · Estremamente tenero",
-    "约 220 克 · 极致鲜嫩"
+    "约 220 克 · 极致鲜嫩",
+    "حوالي 220 غ · فائق الطراوة",
+    "Περίπου 220 γρ. · Εξαιρετικά τρυφερό"
   ],
   "Beef tartare": [
     "Tartar de ternera",
     "Tartare di manzo",
-    "生牛肉塔塔"
+    "生牛肉塔塔",
+    "تارتار اللحم البقري",
+    "Μοσχαρίσιο ταρτάρ"
   ],
   "Approx. 200 g · Hand-cut. Cooking supplement +€3": [
     "Aprox. 200 g · Cortado a cuchillo. Cocinado por +3 €",
     "Circa 200 g · Tagliata al coltello. Supplemento cottura +3 €",
-    "约 200 克 · 手工切制。加热烹调另加 3 €"
+    "约 200 克 · 手工切制。加热烹调另加 3 €",
+    "حوالي 200 غ · مقطّع يدويًا. الطهي مقابل 3 € إضافية",
+    "Περίπου 200 γρ. · Κομμένο στο χέρι. Ψήσιμο +3 €"
   ],
   "Grilled duck breast": [
     "Magret de pato a la parrilla",
     "Petto d’anatra alla griglia",
-    "烤鸭胸"
+    "烤鸭胸",
+    "صدر بط مشوي",
+    "Ψητό στήθος πάπιας"
   ],
   "Pink at heart, reduced jus, honey and pistachio shards": [
     "Centro rosado, jugo reducido, miel y pistachos troceados",
     "Cuore rosato, fondo ridotto, miele e granella di pistacchio",
-    "内里粉红、浓缩肉汁、蜂蜜、开心果碎"
+    "内里粉红、浓缩肉汁、蜂蜜、开心果碎",
+    "وردي من الداخل، مع عصارة لحم مركزة وعسل وفستق مجروش",
+    "Ροζ στο κέντρο, με δεμένη σάλτσα από τους χυμούς του κρέατος, μέλι και σπασμένο φιστίκι Αιγίνης"
   ],
   "Grilled lamb cutlets": [
     "Chuletas de cordero a la parrilla",
     "Costolette d’agnello alla griglia",
-    "烤羊排"
+    "烤羊排",
+    "ريش ضأن مشوية",
+    "Ψητά αρνίσια παϊδάκια"
   ],
   "Approx. 300 g · Flavourful and juicy": [
     "Aprox. 300 g · Sabrosas y jugosas",
     "Circa 300 g · Saporite e succulente",
-    "约 300 克 · 鲜香多汁"
+    "约 300 克 · 鲜香多汁",
+    "حوالي 300 غ · غني بالنكهة والعصارة",
+    "Περίπου 300 γρ. · Γευστικά και ζουμερά"
   ],
   "Rib of beef": [
     "Chuletón de ternera",
     "Costata di manzo",
-    "带骨肋眼牛排"
+    "带骨肋眼牛排",
+    "ضلع بقري",
+    "Μοσχαρίσια μπριζόλα με κόκαλο"
   ],
   "Approx. 500 g · Generous and marbled": [
     "Aprox. 500 g · Generoso y veteado",
     "Circa 500 g · Generosa e marezzata",
-    "约 500 克 · 分量丰盛，油花丰富"
+    "约 500 克 · 分量丰盛，油花丰富",
+    "حوالي 500 غ · قطعة سخية متداخلة الدهن",
+    "Περίπου 500 γρ. · Γενναιόδωρη κοπή με ενδομυϊκό λίπος"
   ],
   "Châteaubriand": [
     "Châteaubriand",
     "Châteaubriand",
-    "夏多布里昂厚切牛柳"
+    "夏多布里昂厚切牛柳",
+    "شاتوبريان",
+    "Σατομπριάν"
   ],
   "Approx. 1 kg · 4 sides and 4 sauces of your choice": [
     "Aprox. 1 kg · 4 guarniciones y 4 salsas a elegir",
     "Circa 1 kg · 4 contorni e 4 salse a scelta",
-    "约 1 千克 · 可选 4 份配菜及 4 份酱汁"
+    "约 1 千克 · 可选 4 份配菜及 4 份酱汁",
+    "حوالي 1 كغ · 4 أطباق جانبية و4 صلصات من اختياركم",
+    "Περίπου 1 κιλό · 4 συνοδευτικά και 4 σάλτσες της επιλογής σας"
   ],
   "Smoked beef short ribs": [
     "Costillas de ternera ahumadas",
     "Costine di manzo affumicate",
-    "烟熏牛肋排"
+    "烟熏牛肋排",
+    "أضلاع بقري قصيرة مدخنة",
+    "Καπνιστά μοσχαρίσια κοντοπλεύρια"
   ],
   "Approx. 1.5 kg · 4 sides and 4 sauces of your choice": [
     "Aprox. 1,5 kg · 4 guarniciones y 4 salsas a elegir",
     "Circa 1,5 kg · 4 contorni e 4 salse a scelta",
-    "约 1.5 千克 · 可选 4 份配菜及 4 份酱汁"
+    "约 1.5 千克 · 可选 4 份配菜及 4 份酱汁",
+    "حوالي 1.5 كغ · 4 أطباق جانبية و4 صلصات من اختياركم",
+    "Περίπου 1,5 κιλό · 4 συνοδευτικά και 4 σάλτσες της επιλογής σας"
   ],
   "Tomahawk steak (Aberdeen Angus)": [
     "Chuletón Tomahawk (Aberdeen Angus)",
     "Bistecca Tomahawk (Aberdeen Angus)",
-    "战斧牛排（阿伯丁安格斯）"
+    "战斧牛排（阿伯丁安格斯）",
+    "ستيك توماهوك (أبردين أنغوس)",
+    "Μπριζόλα τομαχόκ (Aberdeen Angus)"
   ],
   "Approx. 1 kg · 3 sides and 3 sauces of your choice": [
     "Aprox. 1 kg · 3 guarniciones y 3 salsas a elegir",
     "Circa 1 kg · 3 contorni e 3 salse a scelta",
-    "约 1 千克 · 可选 3 份配菜及 3 份酱汁"
+    "约 1 千克 · 可选 3 份配菜及 3 份酱汁",
+    "حوالي 1 كغ · 3 أطباق جانبية و3 صلصات من اختياركم",
+    "Περίπου 1 κιλό · 3 συνοδευτικά και 3 σάλτσες της επιλογής σας"
   ],
   "Parillada for 2": [
     "Parrillada para 2 personas",
     "Grigliata per 2 persone",
-    "双人烤肉拼盘"
+    "双人烤肉拼盘",
+    "مشاوي مشكلة لشخصين",
+    "Ποικιλία ψητών για 2"
   ],
   "Sirloin, duck breast, lamb cutlets · 3 sauces and 3 sides": [
     "Lomo, magret de pato y chuletas de cordero · 3 salsas y 3 guarniciones",
     "Controfiletto, petto d’anatra e costolette d’agnello · 3 salse e 3 contorni",
-    "西冷、鸭胸、羊排 · 3 份酱汁及 3 份配菜"
+    "西冷、鸭胸、羊排 · 3 份酱汁及 3 份配菜",
+    "سيرلوين، صدر بط وريش ضأن · 3 صلصات و3 أطباق جانبية",
+    "Κόντρα φιλέτο, στήθος πάπιας, αρνίσια παϊδάκια · 3 σάλτσες και 3 συνοδευτικά"
   ],
   "Parillada for 3": [
     "Parrillada para 3 personas",
     "Grigliata per 3 persone",
-    "三人烤肉拼盘"
+    "三人烤肉拼盘",
+    "مشاوي مشكلة لثلاثة أشخاص",
+    "Ποικιλία ψητών για 3"
   ],
   "Sirloin, duck breast, lamb cutlets, chicken · 4 sauces and 4 sides": [
     "Lomo, magret de pato, chuletas de cordero y pollo · 4 salsas y 4 guarniciones",
     "Controfiletto, petto d’anatra, costolette d’agnello e pollo · 4 salse e 4 contorni",
-    "西冷、鸭胸、羊排、鸡肉 · 4 份酱汁及 4 份配菜"
+    "西冷、鸭胸、羊排、鸡肉 · 4 份酱汁及 4 份配菜",
+    "سيرلوين، صدر بط، ريش ضأن ودجاج · 4 صلصات و4 أطباق جانبية",
+    "Κόντρα φιλέτο, στήθος πάπιας, αρνίσια παϊδάκια, κοτόπουλο · 4 σάλτσες και 4 συνοδευτικά"
   ],
   "Parillada for 4": [
     "Parrillada para 4 personas",
     "Grigliata per 4 persone",
-    "四人烤肉拼盘"
+    "四人烤肉拼盘",
+    "مشاوي مشكلة لأربعة أشخاص",
+    "Ποικιλία ψητών για 4"
   ],
   "Sirloin, duck breast, lamb cutlets, chicken, hanger steak · 5 sauces and 5 sides": [
     "Lomo, magret de pato, chuletas de cordero, pollo y onglet · 5 salsas y 5 guarniciones",
     "Controfiletto, petto d’anatra, costolette d’agnello, pollo e lombatello · 5 salse e 5 contorni",
-    "西冷、鸭胸、羊排、鸡肉、横膈膜牛排 · 5 份酱汁及 5 份配菜"
+    "西冷、鸭胸、羊排、鸡肉、横膈膜牛排 · 5 份酱汁及 5 份配菜",
+    "سيرلوين، صدر بط، ريش ضأن، دجاج وستيك أونغليه · 5 صلصات و5 أطباق جانبية",
+    "Κόντρα φιλέτο, στήθος πάπιας, αρνίσια παϊδάκια, κοτόπουλο, ονγκλέ · 5 σάλτσες και 5 συνοδευτικά"
   ],
   "Parillada for 5": [
     "Parrillada para 5 personas",
     "Grigliata per 5 persone",
-    "五人烤肉拼盘"
+    "五人烤肉拼盘",
+    "مشاوي مشكلة لخمسة أشخاص",
+    "Ποικιλία ψητών για 5"
   ],
   "Sirloin, duck breast, lamb cutlets, beef fillet, chicken · 6 sauces and 6 sides": [
     "Lomo, magret de pato, chuletas de cordero, solomillo y pollo · 6 salsas y 6 guarniciones",
     "Controfiletto, petto d’anatra, costolette d’agnello, filetto e pollo · 6 salse e 6 contorni",
-    "西冷、鸭胸、羊排、菲力、鸡肉 · 6 份酱汁及 6 份配菜"
+    "西冷、鸭胸、羊排、菲力、鸡肉 · 6 份酱汁及 6 份配菜",
+    "سيرلوين، صدر بط، ريش ضأن، فيليه بقري ودجاج · 6 صلصات و6 أطباق جانبية",
+    "Κόντρα φιλέτο, στήθος πάπιας, αρνίσια παϊδάκια, μοσχαρίσιο φιλέτο, κοτόπουλο · 6 σάλτσες και 6 συνοδευτικά"
   ],
   "Italian-style veal sausages": [
     "Salchichas de ternera a la italiana",
     "Salsicce di vitello all’italiana",
-    "意式小牛肉香肠"
+    "意式小牛肉香肠",
+    "نقانق لحم عجل على الطريقة الإيطالية",
+    "Μοσχαρίσια λουκάνικα ιταλικού τύπου"
   ],
   "Approx. 200 g · Meltingly soft, golden over the embers": [
     "Aprox. 200 g · Tiernas por dentro y doradas a la brasa",
     "Circa 200 g · Morbide al cuore, dorate alla brace",
-    "约 200 克 · 内里柔嫩，炭火烤至金黄"
+    "约 200 克 · 内里柔嫩，炭火烤至金黄",
+    "حوالي 200 غ · طرية ومحمّرة على الجمر",
+    "Περίπου 200 γρ. · Τρυφερά και ροδισμένα στα κάρβουνα"
   ],
   "Approx. 300 g · Slow-cooked with smoky flavours": [
     "Aprox. 300 g · Cocción lenta y sabores ahumados",
     "Circa 300 g · Cottura lenta e aromi affumicati",
-    "约 300 克 · 慢火烹调，烟熏风味"
+    "约 300 克 · 慢火烹调，烟熏风味",
+    "حوالي 300 غ · مطهو ببطء بنكهة مدخنة",
+    "Περίπου 300 γρ. · Σιγομαγειρεμένο με καπνιστές νότες"
   ],
   "Slow-cooked lamb shank": [
     "Jarrete de cordero confitado",
     "Stinco d’agnello confit",
-    "慢炖羊小腿"
+    "慢炖羊小腿",
+    "موزة ضأن مطهوة ببطء",
+    "Σιγομαγειρεμένο αρνίσιο κότσι"
   ],
   "1 piece · Meltingly tender, reduced jus": [
     "1 pieza · Meloso, con jugo reducido",
     "1 pezzo · Morbidissimo, con fondo ridotto",
-    "1 份 · 软嫩，配浓缩肉汁"
+    "1 份 · 软嫩，配浓缩肉汁",
+    "قطعة واحدة · طرية تذوب في الفم مع عصارة مركزة",
+    "1 τεμάχιο · Λιώνει στο στόμα, με δεμένη σάλτσα κρέατος"
   ],
   "Veal cutlet Milanese": [
     "Chuleta de ternera a la milanesa",
     "Cotoletta di vitello alla milanese",
-    "米兰式小牛排"
+    "米兰式小牛排",
+    "إسكالوب عجل على طريقة ميلانو",
+    "Μοσχαρίσιο σνίτσελ μιλανέζ"
   ],
   "Breaded veal cutlet, golden and crisp, tender at heart": [
     "Chuleta de ternera empanada, dorada y crujiente, tierna por dentro",
     "Cotoletta di vitello impanata, dorata e croccante, tenera al cuore",
-    "裹面包糠小牛排，外皮金黄酥脆，内里鲜嫩"
+    "裹面包糠小牛排，外皮金黄酥脆，内里鲜嫩",
+    "إسكالوب عجل بالبقسماط، ذهبي ومقرمش وطري من الداخل",
+    "Παναρισμένο μοσχάρι με χρυσαφένια τραγανή κρούστα και τρυφερό εσωτερικό"
   ],
   "Homemade cordon bleu": [
     "Cordon bleu casero",
     "Cordon bleu della casa",
-    "自制蓝带肉排"
+    "自制蓝带肉排",
+    "كوردون بلو من مطبخنا",
+    "Σπιτικό κορντόν μπλε"
   ],
   "Crisp and meltingly tender": [
     "Crujiente y meloso",
     "Croccante e fondente",
-    "外酥内嫩"
+    "外酥内嫩",
+    "مقرمش من الخارج وطري من الداخل",
+    "Τραγανό απέξω και τρυφερό μέσα"
   ],
   "Tournedos Rossini": [
     "Tournedos Rossini",
     "Tournedos Rossini",
-    "罗西尼牛柳"
+    "罗西尼牛柳",
+    "تورنيدو روسيني",
+    "Τουρνεντό Ροσίνι"
   ],
   "Approx. 220 g · Beef fillet and foie gras": [
     "Aprox. 220 g · Solomillo de ternera y foie gras",
     "Circa 220 g · Filetto di manzo e foie gras",
-    "约 220 克 · 牛柳配肥肝酱"
+    "约 220 克 · 牛柳配肥肝酱",
+    "حوالي 220 غ · فيليه بقري وفوا غرا",
+    "Περίπου 220 γρ. · Μοσχαρίσιο φιλέτο και φουά γκρα"
   ],
   "1/4 grilled free-range chicken": [
     "1/4 de pollo de corral a la parrilla",
     "1/4 di pollo ruspante alla griglia",
-    "四分之一只烤散养鸡"
+    "四分之一只烤散养鸡",
+    "ربع دجاجة بلدية مشوية",
+    "¼ ψητό κοτόπουλο ελευθέρας βοσκής"
   ],
   "Herb-marinated, mustard sauce": [
     "Marinado con hierbas, salsa de mostaza",
     "Marinato alle erbe, salsa alla senape",
-    "香草腌制，配芥末酱"
+    "香草腌制，配芥末酱",
+    "متبّل بالأعشاب مع صلصة الخردل",
+    "Μαριναρισμένο με μυρωδικά και σάλτσα μουστάρδας"
   ],
   "Wagyu carpaccio": [
     "Carpaccio de wagyu",
     "Carpaccio di Wagyu",
-    "和牛生肉薄片"
+    "和牛生肉薄片",
+    "كارباتشيو واغيو",
+    "Καρπάτσιο Wagyu"
   ],
   "Finely sliced and served fresh, so you can enjoy the fineness of its marbling": [
     "Cortado en finas lonchas y servido fresco para apreciar su delicado veteado",
     "Tagliato finemente e servito fresco per apprezzarne la delicata marezzatura",
-    "鲜切薄片，尽享细腻油花"
+    "鲜切薄片，尽享细腻油花",
+    "شرائح رقيقة تُقدّم طازجة لتستمتعوا بتداخل الدهون الدقيق",
+    "Λεπτοκομμένες φρέσκες φέτες που αναδεικνύουν τη λεπτή μαρμάρωση του κρέατος"
   ],
   "Wagyu tacos": [
     "Tacos de wagyu",
     "Tacos di Wagyu",
-    "和牛塔可"
+    "和牛塔可",
+    "تاكوس واغيو",
+    "Τάκος Wagyu"
   ],
   "Wagyu strips, creamy avocado, dynamite sauce": [
     "Tiras de wagyu, aguacate cremoso y salsa dynamite",
     "Straccetti di Wagyu, avocado cremoso e salsa dynamite",
-    "和牛肉条、绵软牛油果、Dynamite 酱"
+    "和牛肉条、绵软牛油果、Dynamite 酱",
+    "شرائح واغيو، كريمة الأفوكادو وصلصة الديناميت",
+    "Λωρίδες Wagyu, κρέμα αβοκάντο και σάλτσα ντάιναμαϊτ"
   ],
   "Wagyu sirloin steak 250 g": [
     "Lomo de wagyu 250 g",
     "Controfiletto di Wagyu 250 g",
-    "和牛西冷牛排 250 克"
+    "和牛西冷牛排 250 克",
+    "ستيك سيرلوين واغيو 250 غ",
+    "Κόντρα φιλέτο Wagyu 250 γρ."
   ],
   "Fine marbling, seared over the embers": [
     "Veteado fino, sellado a la brasa",
     "Marezzatura fine, scottato alla brace",
-    "细腻油花，炭火香煎"
+    "细腻油花，炭火香煎",
+    "تداخل دهني ناعم وتحمير على الجمر",
+    "Λεπτή μαρμάρωση, θωρακισμένο στα κάρβουνα"
   ],
   "Wagyu ribeye steak 250 g": [
     "Entrecot de wagyu 250 g",
     "Entrecôte di Wagyu 250 g",
-    "和牛眼肉牛排 250 克"
+    "和牛眼肉牛排 250 克",
+    "ستيك ريب آي واغيو 250 غ",
+    "Ριμπάι Wagyu 250 γρ."
   ],
   "Generous marbling, pink centre": [
     "Veteado abundante, centro rosado",
     "Marezzatura generosa, cuore rosato",
-    "油花丰富，内里粉红"
+    "油花丰富，内里粉红",
+    "تداخل دهني غني وقلب وردي",
+    "Πλούσια μαρμάρωση και ροζ κέντρο"
   ],
   "All-chocolate cake": [
     "Tarta de chocolate",
     "Torta al cioccolato",
-    "浓巧克力蛋糕"
+    "浓巧克力蛋糕",
+    "كيكة الشوكولاتة الغنية",
+    "Κέικ με σοκολάτα σε κάθε στρώση"
   ],
   "Chocolate cake, vanilla cream, vanilla ice cream": [
     "Tarta de chocolate, crema de vainilla y helado de vainilla",
     "Torta al cioccolato, crema alla vaniglia e gelato alla vaniglia",
-    "巧克力蛋糕、香草奶油、香草冰淇淋"
+    "巧克力蛋糕、香草奶油、香草冰淇淋",
+    "كيكة شوكولاتة، كريمة فانيليا وآيس كريم فانيليا",
+    "Κέικ σοκολάτας, κρέμα βανίλιας και παγωτό βανίλια"
   ],
   "Crème brûlée": [
     "Crème brûlée",
     "Crème brûlée",
-    "法式焦糖布丁"
+    "法式焦糖布丁",
+    "كريم بروليه",
+    "Κρεμ μπρουλέ"
   ],
   "Crème brûlée, vanilla cream, red berries": [
     "Crème brûlée, crema de vainilla y frutos rojos",
     "Crème brûlée, crema alla vaniglia e frutti rossi",
-    "焦糖布丁、香草奶油、红色浆果"
+    "焦糖布丁、香草奶油、红色浆果",
+    "كريم بروليه، كريمة فانيليا وفواكه حمراء",
+    "Κρεμ μπρουλέ, κρέμα βανίλιας και κόκκινα φρούτα"
   ],
   "Profiteroles": [
     "Profiteroles",
     "Profiteroles",
-    "巧克力冰淇淋泡芙"
+    "巧克力冰淇淋泡芙",
+    "بروفيترول",
+    "Προφιτερόλ"
   ],
   "Choux buns filled with vanilla ice cream, crunchy chocolate, generously topped with hot chocolate": [
     "Profiteroles rellenos de helado de vainilla, chocolate crujiente y abundante chocolate caliente",
     "Bignè ripieni di gelato alla vaniglia, cioccolato croccante e una generosa colata di cioccolato caldo",
-    "香草冰淇淋夹心泡芙、脆巧克力，淋上浓郁热巧克力酱"
+    "香草冰淇淋夹心泡芙、脆巧克力，淋上浓郁热巧克力酱",
+    "عجينة شو محشوّة بآيس كريم الفانيليا وشوكولاتة مقرمشة، مغطاة بسخاء بالشوكولاتة الساخنة",
+    "Σου με παγωτό βανίλια και τραγανή σοκολάτα, περιχυμένα με άφθονη ζεστή σοκολάτα"
   ],
   "Lemon meringue tart": [
     "Tarta de limón y merengue",
     "Crostata al limone meringata",
-    "柠檬蛋白霜挞"
+    "柠檬蛋白霜挞",
+    "تارت الليمون بالميرينغ",
+    "Τάρτα λεμονιού με μαρέγκα"
   ],
   "Tangy lemon cream, shortcrust pastry": [
     "Crema de limón ácida, masa sablé",
     "Crema al limone acidula, pasta frolla",
-    "酸香柠檬奶油、酥皮挞底"
+    "酸香柠檬奶油、酥皮挞底",
+    "كريمة ليمون منعشة وعجينة هشة",
+    "Δροσερή όξινη κρέμα λεμονιού και ζύμη τάρτας"
   ],
   "Trompe-l’œil": [
     "Postre trampantojo",
     "Dolce trompe-l’œil",
-    "仿真造型甜点"
+    "仿真造型甜点",
+    "حلوى الخداع البصري",
+    "Γλυκό οφθαλμαπάτη"
   ],
   "Frozen lemon": [
     "Limón helado",
     "Limone gelato",
-    "柠檬冰霜"
+    "柠檬冰霜",
+    "ليمون مثلج",
+    "Παγωμένο λεμόνι"
   ],
   "Tarte tatin": [
     "Tarta tatin",
     "Tarte tatin",
-    "法式反烤苹果挞"
+    "法式反烤苹果挞",
+    "تارت تاتان",
+    "Τάρτα τατέν"
   ],
   "Served warm with a scoop of ice cream, salted butter caramel and hazelnut shards": [
     "Servida templada con una bola de helado, caramelo de mantequilla salada y avellanas troceadas",
     "Servita tiepida con una pallina di gelato, caramello al burro salato e granella di nocciole",
-    "温热上桌，配冰淇淋、海盐黄油焦糖及榛子碎"
+    "温热上桌，配冰淇淋、海盐黄油焦糖及榛子碎",
+    "تُقدّم دافئة مع كرة آيس كريم وكراميل بالزبدة المملحة وبندق مجروش",
+    "Σερβίρεται ζεστή με μία μπάλα παγωτό, καραμέλα με αλατισμένο βούτυρο και τριμμένα φουντούκια"
   ],
   "Homemade chocolate mousse": [
     "Mousse de chocolate casera",
     "Mousse al cioccolato della casa",
-    "自制巧克力慕斯"
+    "自制巧克力慕斯",
+    "موس الشوكولاتة من مطبخنا",
+    "Σπιτική μους σοκολάτας"
   ],
   "Intense chocolate mousse, light and silky, crunchy chocolate shards": [
     "Mousse de chocolate intenso, ligera y cremosa, con trocitos de chocolate crujiente",
     "Mousse al cioccolato intenso, leggera e vellutata, con scaglie di cioccolato croccante",
-    "浓郁巧克力慕斯，轻盈丝滑，搭配脆巧克力碎"
+    "浓郁巧克力慕斯，轻盈丝滑，搭配脆巧克力碎",
+    "موس شوكولاتة غني وخفيف بقوام حريري مع قطع شوكولاتة مقرمشة",
+    "Ανάλαφρη, βελούδινη μους με έντονη γεύση σοκολάτας και τραγανά κομμάτια σοκολάτας"
   ],
   "Signature set menu": [
     "Fórmula Signature",
     "Formula Signature",
-    "招牌套餐"
+    "招牌套餐",
+    "وجبة سيغنتشر",
+    "Μενού Signature"
   ],
   "One sweet or savoury dish + a hot drink (tea, espresso or café crème) + orange juice or lemonade.": [
     "Un plato dulce o salado + una bebida caliente (té, espresso o café con leche) + un zumo de naranja o una limonada.",
     "Un piatto dolce o salato + una bevanda calda (tè, espresso o caffè latte) + succo d’arancia o limonata.",
-    "一份甜味或咸味餐点 + 一杯热饮（茶、浓缩咖啡或牛奶咖啡）+ 橙汁或柠檬饮"
+    "一份甜味或咸味餐点 + 一杯热饮（茶、浓缩咖啡或牛奶咖啡）+ 橙汁或柠檬饮",
+    "طبق حلو أو مالح مع مشروب ساخن (شاي أو إسبريسو أو قهوة بالكريمة) وعصير برتقال أو ليموناضة.",
+    "Ένα γλυκό ή αλμυρό πιάτο, ένα ζεστό ρόφημα (τσάι, εσπρέσο ή καφέ με κρέμα) και χυμός πορτοκάλι ή λεμονάδα."
   ],
   "Premium set menu": [
     "Fórmula Premium",
     "Formula Premium",
-    "尊享套餐"
+    "尊享套餐",
+    "وجبة بريميوم",
+    "Μενού Premium"
   ],
   "One sweet dish + one savoury dish + a hot drink of your choice + orange juice or lemonade.": [
     "Un plato dulce + un plato salado + una bebida caliente a elegir + un zumo de naranja o una limonada.",
     "Un piatto dolce + un piatto salato + una bevanda calda a scelta + succo d’arancia o limonata.",
-    "一份甜味餐点 + 一份咸味餐点 + 自选热饮 + 橙汁或柠檬饮"
+    "一份甜味餐点 + 一份咸味餐点 + 自选热饮 + 橙汁或柠檬饮",
+    "طبق حلو وطبق مالح مع مشروب ساخن من اختياركم وعصير برتقال أو ليموناضة.",
+    "Ένα γλυκό και ένα αλμυρό πιάτο, ένα ζεστό ρόφημα της επιλογής σας και χυμός πορτοκάλι ή λεμονάδα."
   ],
   "Matcha Latte": [
     "Latte de matcha",
     "Latte al matcha",
-    "抹茶拿铁"
+    "抹茶拿铁",
+    "ماتشا لاتيه",
+    "Μάτσα λάτε"
   ],
   "Strawberry Matcha": [
     "Matcha con fresa",
     "Matcha alla fragola",
-    "草莓抹茶"
+    "草莓抹茶",
+    "ماتشا بالفراولة",
+    "Μάτσα με φράουλα"
   ],
   "Coconut Matcha": [
     "Matcha con coco",
     "Matcha al cocco",
-    "椰香抹茶"
+    "椰香抹茶",
+    "ماتشا بجوز الهند",
+    "Μάτσα με καρύδα"
   ],
   "Mango Matcha": [
     "Matcha con mango",
     "Matcha al mango",
-    "芒果抹茶"
+    "芒果抹茶",
+    "ماتشا بالمانجو",
+    "Μάτσα με μάνγκο"
   ],
   "Matcha Tonic (iced)": [
     "Matcha Tonic (frío)",
     "Matcha Tonic (freddo)",
-    "冰抹茶汤力"
+    "冰抹茶汤力",
+    "ماتشا تونيك مثلج",
+    "Μάτσα τόνικ με πάγο"
   ],
   "Ube Latte": [
     "Latte de ube",
     "Latte all’ube",
-    "紫薯拿铁"
+    "紫薯拿铁",
+    "أوبي لاتيه",
+    "Λάτε με ούμπε"
   ],
   "Rose Latte": [
     "Latte de rosa",
     "Latte alla rosa",
-    "玫瑰拿铁"
+    "玫瑰拿铁",
+    "لاتيه بالورد",
+    "Λάτε με τριαντάφυλλο"
   ],
   "Pistachio Latte": [
     "Latte de pistacho",
     "Latte al pistacchio",
-    "开心果拿铁"
+    "开心果拿铁",
+    "لاتيه بالفستق",
+    "Λάτε με φιστίκι Αιγίνης"
   ],
   "Espresso": [
     "Espresso",
     "Espresso",
-    "浓缩咖啡"
+    "浓缩咖啡",
+    "إسبريسو",
+    "Εσπρέσο"
   ],
   "Double Espresso": [
     "Espresso doble",
     "Doppio espresso",
-    "双份浓缩咖啡"
+    "双份浓缩咖啡",
+    "إسبريسو مزدوج",
+    "Διπλός εσπρέσο"
   ],
   "Long coffee": [
     "Café largo",
     "Caffè lungo",
-    "长萃咖啡"
+    "长萃咖啡",
+    "قهوة لونغو",
+    "Καφές λούνγκο"
   ],
   "Cappuccino": [
     "Capuchino",
     "Cappuccino",
-    "卡布奇诺"
+    "卡布奇诺",
+    "كابتشينو",
+    "Καπουτσίνο"
   ],
   "Café crème": [
     "Café con leche",
     "Caffè latte",
-    "牛奶咖啡"
+    "牛奶咖啡",
+    "قهوة بالكريمة",
+    "Καφές με κρέμα"
   ],
   "Tea": [
     "Té",
     "Tè",
-    "茶"
+    "茶",
+    "شاي",
+    "Τσάι"
   ],
   "Black, green or berry": [
     "Negro, verde o frutos rojos",
     "Nero, verde o ai frutti rossi",
-    "红茶、绿茶或红色浆果茶"
+    "红茶、绿茶或红色浆果茶",
+    "أسود أو أخضر أو بالفواكه الحمراء",
+    "Μαύρο, πράσινο ή με φρούτα του δάσους"
   ],
   "Herbal tea": [
     "Infusión",
     "Tisana",
-    "花草茶"
+    "花草茶",
+    "منقوع أعشاب",
+    "Αφέψημα βοτάνων"
   ],
   "Verbena, mint or chamomile": [
     "Verbena, menta o manzanilla",
     "Verbena, menta o camomilla",
-    "马鞭草、薄荷或洋甘菊"
+    "马鞭草、薄荷或洋甘菊",
+    "لويزة أو نعناع أو بابونج",
+    "Λουίζα, μέντα ή χαμομήλι"
   ],
   "Hot chocolate": [
     "Chocolate caliente",
     "Cioccolata calda",
-    "热巧克力"
+    "热巧克力",
+    "شوكولاتة ساخنة",
+    "Ζεστή σοκολάτα"
   ],
   "Pepsi / Pepsi Max": [
     "Pepsi / Pepsi Max",
     "Pepsi / Pepsi Max",
-    "百事可乐 / 百事无糖可乐"
+    "百事可乐 / 百事无糖可乐",
+    "بيبسي / بيبسي ماكس",
+    "Pepsi / Pepsi Max"
   ],
   "Phénix Lemonade": [
     "Limonada Phénix",
     "Limonata Phénix",
-    "Phénix 柠檬汽水"
+    "Phénix 柠檬汽水",
+    "ليموناضة فينيكس",
+    "Λεμονάδα Phénix"
   ],
   "Schweppes Citrus / Tonic": [
     "Schweppes cítricos / tónica",
     "Schweppes agrumi / tonica",
-    "怡泉柑橘汽水 / 汤力水"
+    "怡泉柑橘汽水 / 汤力水",
+    "شويبس حمضيات / تونيك",
+    "Schweppes με εσπεριδοειδή / τόνικ"
   ],
   "Orangina": [
     "Orangina",
     "Orangina",
-    "Orangina 橙味汽水"
+    "Orangina 橙味汽水",
+    "أورانجينا",
+    "Orangina"
   ],
   "Oasis Tropical": [
     "Oasis Tropical",
     "Oasis Tropical",
-    "Oasis 热带水果饮料"
+    "Oasis 热带水果饮料",
+    "أواسيس تروبيكال",
+    "Oasis Tropical"
   ],
   "Fuze Tea": [
     "Fuze Tea",
     "Fuze Tea",
-    "Fuze 冰茶"
+    "Fuze 冰茶",
+    "فيوز تي",
+    "Fuze Tea"
   ],
   "Homemade lemonade": [
     "Limonada casera",
     "Limonata della casa",
-    "自制柠檬饮"
+    "自制柠檬饮",
+    "ليموناضة منزلية",
+    "Σπιτική λεμονάδα"
   ],
   "Orange juice": [
     "Zumo de naranja",
     "Succo d’arancia",
-    "橙汁"
+    "橙汁",
+    "عصير برتقال",
+    "Χυμός πορτοκάλι"
   ],
   "Artisan apple juice": [
     "Zumo de manzana artesanal",
     "Succo di mela artigianale",
-    "手工苹果汁"
+    "手工苹果汁",
+    "عصير تفاح حرفي",
+    "Χειροποίητος χυμός μήλου"
   ],
   "Pago": [
     "Pago",
     "Pago",
-    "Pago 果汁"
+    "Pago 果汁",
+    "باغو",
+    "Pago"
   ],
   "Apricot, ACE, strawberry or pineapple": [
     "Albaricoque, ACE, fresa o piña",
     "Albicocca, ACE, fragola o ananas",
-    "杏、ACE 混合果汁、草莓或菠萝"
+    "杏、ACE 混合果汁、草莓或菠萝",
+    "مشمش أو إيه سي إي أو فراولة أو أناناس",
+    "Βερίκοκο, ACE, φράουλα ή ανανάς"
   ],
   "La Bonne Mère": [
     "La Bonne Mère",
     "La Bonne Mère",
+    "La Bonne Mère",
+    "لا بون مير",
     "La Bonne Mère"
   ],
   "Amaretto 0.0, pineapple, vanilla, lime": [
     "Amaretto 0.0, piña, vainilla y lima",
     "Amaretto 0.0, ananas, vaniglia e lime",
-    "无酒精杏仁风味饮、菠萝、香草、青柠"
+    "无酒精杏仁风味饮、菠萝、香草、青柠",
+    "أماريتو 0.0، أناناس، فانيليا وليمون أخضر",
+    "Αμαρέτο 0.0, ανανάς, βανίλια και λάιμ"
   ],
   "Hibiscus Kiss": [
     "Hibiscus Kiss",
     "Hibiscus Kiss",
-    "Hibiscus Kiss 洛神之吻"
+    "Hibiscus Kiss 洛神之吻",
+    "هيبيسكوس كيس",
+    "Hibiscus Kiss"
   ],
   "Hibiscus flower, citrus, mint": [
     "Flor de hibisco, cítricos y menta",
     "Fiore d’ibisco, agrumi e menta",
-    "洛神花、柑橘、薄荷"
+    "洛神花、柑橘、薄荷",
+    "زهرة الكركديه، حمضيات ونعناع",
+    "Άνθος ιβίσκου, εσπεριδοειδή και μέντα"
   ],
   "Jardins Nocturnes": [
     "Jardins Nocturnes",
     "Jardins Nocturnes",
-    "Jardins Nocturnes 夜之花园"
+    "Jardins Nocturnes 夜之花园",
+    "جاردان نوكتورن",
+    "Jardins Nocturnes"
   ],
   "Gin 0.0, cucumber, lavender, lemon": [
     "Ginebra 0.0, pepino, lavanda y limón",
     "Gin 0.0, cetriolo, lavanda e limone",
-    "无酒精金酒、黄瓜、薰衣草、柠檬"
+    "无酒精金酒、黄瓜、薰衣草、柠檬",
+    "جين 0.0، خيار، لافندر وليمون",
+    "Τζιν 0.0, αγγούρι, λεβάντα και λεμόνι"
   ],
   "Paradis Rose": [
     "Paradis Rose",
     "Paradis Rose",
-    "Paradis Rose 玫瑰天堂"
+    "Paradis Rose 玫瑰天堂",
+    "بارادي روز",
+    "Paradis Rose"
   ],
   "Cranberry, rose, vanilla, candyfloss": [
     "Arándano rojo, rosa, vainilla y algodón de azúcar",
     "Mirtillo rosso, rosa, vaniglia e zucchero filato",
-    "蔓越莓、玫瑰、香草、棉花糖"
+    "蔓越莓、玫瑰、香草、棉花糖",
+    "توت بري، ورد، فانيليا وغزل البنات",
+    "Κράνμπερι, τριαντάφυλλο, βανίλια και μαλλί της γριάς"
   ],
   "Le Pagnol": [
     "Le Pagnol",
     "Le Pagnol",
+    "Le Pagnol",
+    "لو بانيول",
     "Le Pagnol"
   ],
   "Pineapple, passion fruit, raspberry, mango": [
     "Piña, maracuyá, frambuesa y mango",
     "Ananas, frutto della passione, lampone e mango",
-    "菠萝、百香果、覆盆子、芒果"
+    "菠萝、百香果、覆盆子、芒果",
+    "أناناس، باشن فروت، توت العليق ومانجو",
+    "Ανανάς, φρούτο του πάθους, σμέουρο και μάνγκο"
   ],
   "Ginger Glow": [
     "Ginger Glow",
     "Ginger Glow",
-    "Ginger Glow 姜香微光"
+    "Ginger Glow 姜香微光",
+    "جينجر غلو",
+    "Ginger Glow"
   ],
   "Fresh ginger infusion": [
     "Infusión de jengibre fresco",
     "Infuso di zenzero fresco",
-    "鲜姜浸饮"
+    "鲜姜浸饮",
+    "منقوع الزنجبيل الطازج",
+    "Έγχυμα φρέσκου τζίντζερ"
   ],
   "Pink Citronnade Splash": [
     "Pink Citronnade Splash",
     "Pink Citronnade Splash",
-    "粉红柠檬特饮"
+    "粉红柠檬特饮",
+    "بينك سيتروناد سبلاش",
+    "Pink Citronnade Splash"
   ],
   "Homemade lemonade, grenadine": [
     "Limonada casera y granadina",
     "Limonata della casa e granatina",
-    "自制柠檬汽水、红石榴糖浆"
+    "自制柠檬汽水、红石榴糖浆",
+    "ليموناضة منزلية وشراب الغرينادين",
+    "Σπιτική λεμονάδα και γρεναδίνη"
   ],
   "Bleu Marin": [
     "Bleu Marin",
     "Bleu Marin",
-    "Bleu Marin 海蓝"
+    "Bleu Marin 海蓝",
+    "بلو ماران",
+    "Bleu Marin"
   ],
   "Curaçao, sparkling lemonade, mint": [
     "Curaçao, limonada con gas y menta",
     "Curaçao, limonata frizzante e menta",
-    "库拉索风味饮、柠檬汽水、薄荷"
+    "库拉索风味饮、柠檬汽水、薄荷",
+    "كوراساو، ليموناضة غازية ونعناع",
+    "Κουρασάο, ανθρακούχα λεμονάδα και μέντα"
   ],
   "Saint-Barth": [
     "Saint-Barth",
     "Saint-Barth",
+    "Saint-Barth",
+    "سان بارت",
     "Saint-Barth"
   ],
   "Pineapple, coconut, vanilla": [
     "Piña, coco y vainilla",
     "Ananas, cocco e vaniglia",
-    "菠萝、椰子、香草"
+    "菠萝、椰子、香草",
+    "أناناس، جوز الهند وفانيليا",
+    "Ανανάς, καρύδα και βανίλια"
   ],
   "Signature Mojito": [
     "Mojito de la casa",
     "Mojito della casa",
-    "招牌莫吉托"
+    "招牌莫吉托",
+    "موهيتو سيغنتشر",
+    "Μοχίτο Signature"
   ],
   "Mint, lime · Classic, strawberry or passion fruit": [
     "Menta, lima · Clásico, fresa o maracuyá",
     "Menta, lime · Classico, fragola o frutto della passione",
-    "薄荷、青柠 · 经典、草莓或百香果"
+    "薄荷、青柠 · 经典、草莓或百香果",
+    "نعناع وليمون أخضر · كلاسيكي أو بالفراولة أو بالباشن فروت",
+    "Μέντα και λάιμ · Κλασικό, με φράουλα ή με φρούτο του πάθους"
   ],
   "Sides": [
     "Guarniciones",
     "Contorni",
-    "配菜"
+    "配菜",
+    "أطباق جانبية",
+    "Συνοδευτικά"
   ],
   "Homemade sauces": [
     "Salsas caseras",
     "Salse della casa",
-    "自制酱汁"
+    "自制酱汁",
+    "صلصات من مطبخنا",
+    "Σπιτικές σάλτσες"
   ],
   "Homemade fries": [
     "Patatas fritas caseras",
     "Patatine fritte della casa",
-    "自制薯条"
+    "自制薯条",
+    "بطاطس مقلية من مطبخنا",
+    "Σπιτικές τηγανητές πατάτες"
   ],
   "Creamed spinach": [
     "Espinacas a la crema",
     "Spinaci alla panna",
-    "奶油菠菜"
+    "奶油菠菜",
+    "سبانخ بالكريمة",
+    "Σπανάκι με κρέμα"
   ],
   "Truffle mashed potatoes (+€5)": [
     "Puré de patatas trufado (+5 €)",
     "Purè al tartufo (+5 €)",
-    "松露土豆泥（+5 €）"
+    "松露土豆泥（+5 €）",
+    "بطاطس مهروسة بالكمأة (+5 €)",
+    "Πουρές πατάτας με τρούφα (+5 €)"
   ],
   "Grilled vegetables": [
     "Verduras",
     "Verdure",
-    "蔬菜"
+    "蔬菜",
+    "خضار مشوية",
+    "Ψητά λαχανικά"
   ],
   "Mashed potatoes": [
     "Puré de patatas",
     "Purè di patate",
-    "土豆泥"
+    "土豆泥",
+    "بطاطس مهروسة",
+    "Πουρές πατάτας"
   ],
   "Provençal tomatoes": [
     "Tomates a la provenzal",
     "Pomodori alla provenzale",
-    "普罗旺斯番茄"
+    "普罗旺斯番茄",
+    "طماطم على الطريقة البروفنسالية",
+    "Ντομάτες Προβηγκίας"
   ],
   "Potato gratin": [
     "Gratinado de patatas",
     "Gratin di patate",
-    "奶油焗土豆"
+    "奶油焗土豆",
+    "غراتان البطاطس",
+    "Πατάτες ογκρατέν"
   ],
   "Baby leaf salad": [
     "Ensalada de brotes tiernos",
     "Insalata di misticanza",
-    "嫩叶生菜沙拉"
+    "嫩叶生菜沙拉",
+    "سلطة أوراق طرية",
+    "Σαλάτα με τρυφερά φύλλα"
   ],
   "Rice": [
     "Arroz",
     "Riso",
-    "米饭"
+    "米饭",
+    "أرز",
+    "Ρύζι"
   ],
   "Pepper": [
     "Pimienta",
     "Pepe",
-    "胡椒酱"
+    "胡椒酱",
+    "صلصة الفلفل",
+    "Πιπεράτη σάλτσα"
   ],
   "Rich meat jus": [
     "Jugo de carne reducido",
     "Fondo di carne ristretto",
-    "浓缩肉汁"
+    "浓缩肉汁",
+    "عصارة لحم مركزة",
+    "Συμπυκνωμένος ζωμός κρέατος"
   ],
   "Tartare": [
     "Tártara",
     "Tartara",
-    "塔塔酱"
+    "塔塔酱",
+    "صلصة التارتار",
+    "Σάλτσα ταρτάρ"
   ],
   "Cheese cream": [
     "Crema de queso",
     "Crema di formaggio",
-    "奶酪奶油酱"
+    "奶酪奶油酱",
+    "كريمة الجبن",
+    "Κρέμα τυριού"
   ],
   "Smoked chipotle": [
     "Chipotle ahumado",
     "Chipotle affumicato",
-    "烟熏墨西哥辣椒酱"
+    "烟熏墨西哥辣椒酱",
+    "شيبوتلي مدخن",
+    "Καπνιστό τσιπότλε"
   ],
   "Mushroom": [
     "Setas",
     "Funghi",
-    "蘑菇酱"
+    "蘑菇酱",
+    "صلصة الفطر",
+    "Σάλτσα μανιταριών"
   ],
   "Roquefort": [
     "Roquefort",
     "Roquefort",
-    "洛克福蓝纹奶酪酱"
+    "洛克福蓝纹奶酪酱",
+    "روكفور",
+    "Ροκφόρ"
   ],
   "Truffle sauce (+€4)": [
     "Salsa de trufa (+4 €)",
     "Salsa al tartufo (+4 €)",
-    "松露酱（+4 €）"
+    "松露酱（+4 €）",
+    "صلصة الكمأة (+4 €)",
+    "Σάλτσα τρούφας (+4 €)"
   ],
   "Lemon jalapeño": [
     "Jalapeño y limón",
     "Jalapeño e limone",
-    "柠檬墨西哥青椒酱"
+    "柠檬墨西哥青椒酱",
+    "هالبينو بالليمون",
+    "Χαλαπένιο με λεμόνι"
   ]
 }

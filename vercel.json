@@ -30,6 +30,16 @@
       }
     },
     {
+      "src": "^/relooking/?$",
+      "has": [
+        {
+          "type": "host",
+          "value": "reservation.beefhouse-marseille.fr"
+        }
+      ],
+      "dest": "/reservation/relooking.html"
+    },
+    {
       "src": "^/(?:index\\.html)?$",
       "has": [
         {

@@ -98,5 +98,25 @@
     "language": "Γλώσσα μενού",
     "image": "Κρέας ψημένο στα ξύλα",
     "caption": "Η τέχνη της θράκας"
+  },
+  {
+    "menu": "Speisekarte",
+    "intro": "Der Geschmack des Feuers. Der Genuss am Tisch.",
+    "welcome": "Willkommen an Ihrem Tisch",
+    "search": "Gericht oder Getränk suchen…",
+    "all": "Ganze Speisekarte",
+    "extras": "Beilagen und Saucen",
+    "pdf": "Speisekarte als PDF (FR/EN)",
+    "origin": "Herkunft des Fleisches: EU",
+    "empty": "Keine passenden Gerichte oder Getränke gefunden.",
+    "reset": "Suche zurücksetzen",
+    "found": "Treffer",
+    "nav": "Kategorien der Speisekarte",
+    "top": "Nach oben",
+    "note": "Bei Fragen zu Gerichten oder Allergenen hilft Ihnen unser Team gerne weiter.",
+    "tag": "Alter Hafen · Marseille",
+    "language": "Sprache der Speisekarte",
+    "image": "Über Holzfeuer gegrilltes Fleisch",
+    "caption": "Die Kunst des Grillens"
   }
 ]

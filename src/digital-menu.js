@@ -44,7 +44,7 @@ function renderSections(){
   const html=categories.map((c,index)=>{
     const items=c.items.filter(item=>!term||norm([name(item),description(item),text(c.name),(c.notice?text(c.notice):'')].join(' ')).includes(term));count+=items.length;
     if(!items.length)return '';
-    return `<section class="menu-section" id="${c.id}" aria-labelledby="title-${c.id}"><header class="category-heading"><span>${String(index+1).padStart(2,'0')}</span><h2 id="title-${c.id}">${text(c.name)}</h2><i aria-hidden="true"></i></header>${c.notice?`<p class="availability-note">${esc(text(c.notice))}</p>`:''}<div class="dish-list">${items.map(item=>`<article class="dish"><div><h3>${esc(name(item))}</h3>${description(item)?`<p>${esc(description(item))}</p>`:''}</div><span class="price" dir="ltr">${price(item[2])}</span></article>`).join('')}</div></section>`;
+    return `<section class="menu-section" id="${c.id}" aria-labelledby="title-${c.id}"><header class="category-heading"><span>${String(index+1).padStart(2,'0')}</span><h2 id="title-${c.id}">${text(c.name)}</h2><i aria-hidden="true"></i></header>${c.notice?`<p class="availability-note">${esc(text(c.notice))}</p>`:''}<div class="dish-list">${items.map(item=>`<article class="dish"><div><h3>${esc(name(item))}</h3>${description(item)?`<p>${esc(description(item))}</p>`:''}</div>${item[2]==null?'':`<span class="price" dir="ltr">${price(item[2])}</span>`}</article>`).join('')}</div></section>`;
   }).join('');
   const extraGroups=extras.map(group=>({...group,items:group.items.filter(item=>!term||norm(name(item)+' '+text(group.name)).includes(term))})).filter(g=>g.items.length);
   count+=extraGroups.reduce((sum,g)=>sum+g.items.length,0);

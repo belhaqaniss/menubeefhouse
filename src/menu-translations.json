@@ -1446,5 +1446,69 @@
     "هالبينو بالليمون",
     "Χαλαπένιο με λεμόνι",
     "Zitrone und Jalapeño"
+  ],
+  "Chocolate and pear tart": [
+    "Tarta de chocolate y pera",
+    "Crostata al cioccolato e pera",
+    "巧克力梨挞",
+    "تارت الشوكولاتة والإجاص",
+    "Τάρτα σοκολάτας και αχλαδιού",
+    "Schokoladen-Birnen-Tarte"
+  ],
+  "Tart filled with vanilla pastry cream and pear jelly, finished with smooth milk chocolate.": [
+    "Tarta rellena de crema pastelera de vainilla y gelatina de pera, con un toque de chocolate con leche cremoso.",
+    "Crostata farcita con crema pasticcera alla vaniglia e gelatina di pera, completata da vellutato cioccolato al latte.",
+    "香草卡仕达酱与梨冻为馅，搭配丝滑牛奶巧克力。",
+    "تارت محشو بكريمة الفانيليا وهلام الإجاص، مع شوكولاتة الحليب الناعمة.",
+    "Τάρτα με κρέμα ζαχαροπλαστικής βανίλιας, ζελέ αχλαδιού και βελούδινη σοκολάτα γάλακτος.",
+    "Tarte mit Vanillecreme und Birnengelee, verfeinert mit zarter Milchschokolade."
+  ],
+  "Raspberry and pistachio tart": [
+    "Tarta de frambuesa y pistacho",
+    "Crostata al lampone e pistacchio",
+    "覆盆子开心果挞",
+    "تارت التوت العليق والفستق",
+    "Τάρτα με σμέουρα και φιστίκι",
+    "Himbeer-Pistazien-Tarte"
+  ],
+  "Tart with pistachio pastry cream, raspberry jelly, lime zest and fresh raspberries.": [
+    "Tarta con crema pastelera de pistacho, gelatina de frambuesa, ralladura de lima y frambuesas frescas.",
+    "Crostata con crema pasticcera al pistacchio, gelatina di lamponi, scorza di lime e lamponi freschi.",
+    "开心果卡仕达酱、覆盆子冻、青柠皮屑与新鲜覆盆子。",
+    "تارت بكريمة الفستق وهلام التوت العليق وبرش الليمون الأخضر وتوت العليق الطازج.",
+    "Τάρτα με κρέμα ζαχαροπλαστικής φιστικιού, ζελέ σμέουρου, ξύσμα λάιμ και φρέσκα σμέουρα.",
+    "Tarte mit Pistaziencreme, Himbeergelee, Limettenabrieb und frischen Himbeeren."
+  ],
+  "Snickers-inspired dessert glass": [
+    "Vasito de Snickers reinventado",
+    "Dessert al bicchiere ispirato allo Snickers",
+    "创意士力架甜品杯",
+    "حلوى سنيكرز في كأس بلمسة مبتكرة",
+    "Γλυκό σε ποτήρι εμπνευσμένο από το Snickers",
+    "Dessert im Glas nach Snickers-Art"
+  ],
+  "Homemade crumble, homemade salted butter caramel, whipped milk chocolate ganache and caramelised pecans.": [
+    "Crumble casero, caramelo casero de mantequilla salada, ganache montada de chocolate con leche y nueces pecanas caramelizadas.",
+    "Crumble fatto in casa, caramello al burro salato fatto in casa, ganache montata al cioccolato al latte e noci pecan caramellate.",
+    "自制酥粒、自制海盐黄油焦糖、打发的牛奶巧克力甘纳许和焦糖碧根果。",
+    "فتات مقرمش وكراميل بالزبدة المملحة محضّران في المطعم، مع غاناش مخفوق بشوكولاتة الحليب وجوز البيكان المكرمل.",
+    "Σπιτικό κραμπλ, σπιτική καραμέλα με αλατισμένο βούτυρο, αφράτη γκανάς σοκολάτας γάλακτος και καραμελωμένα πεκάν.",
+    "Hausgemachte Streusel, hausgemachtes Salzbutterkaramell, aufgeschlagene Milchschokoladen-Ganache und karamellisierte Pekannüsse."
+  ],
+  "Red berry panna cotta": [
+    "Panna cotta con frutos rojos",
+    "Panna cotta ai frutti rossi",
+    "红莓意式奶冻",
+    "بانا كوتا بالفواكه الحمراء",
+    "Πανακότα με κόκκινα φρούτα",
+    "Panna cotta mit roten Beeren"
+  ],
+  "Panna cotta served with homemade crumble, pieces of fresh raspberry and lime zest.": [
+    "Panna cotta con crumble casero, trozos de frambuesa fresca y ralladura de lima.",
+    "Panna cotta con crumble fatto in casa, pezzetti di lamponi freschi e scorza di lime.",
+    "意式奶冻搭配自制酥粒、新鲜覆盆子碎和青柠皮屑。",
+    "بانا كوتا مع فتات مقرمش محضّر في المطعم وقطع توت العليق الطازج وبرش الليمون الأخضر.",
+    "Πανακότα με σπιτικό κραμπλ, κομματάκια φρέσκων σμέουρων και ξύσμα λάιμ.",
+    "Panna cotta mit hausgemachten Streuseln, frischen Himbeerstückchen und Limettenabrieb."
   ]
 }

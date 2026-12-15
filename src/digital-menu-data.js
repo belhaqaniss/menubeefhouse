@@ -55,6 +55,10 @@ export const categories = [
     ['Entrecôte de wagyu 250 g','Wagyu ribeye steak 250 g',72,'Marbrure généreuse, cœur rosé','Generous marbling, pink centre'],
   ]},
   { id:'desserts', name:['Desserts','Desserts'], short:['Desserts','Desserts'], items:[
+    ["Tarte chocolat & poire", "Chocolate and pear tart", null, "Tarte garnie d’une crème pâtissière à la vanille, d’une gelée de poire et sublimée par un chocolat au lait onctueux.", "Tart filled with vanilla pastry cream and pear jelly, finished with smooth milk chocolate."],
+    ["Tarte framboise & pistache", "Raspberry and pistachio tart", null, "Tarte à la crème pâtissière à la pistache, accompagnée d’une gelée de framboise, de zestes de citron vert et de framboises fraîches.", "Tart with pistachio pastry cream, raspberry jelly, lime zest and fresh raspberries."],
+    ["Verrine Snickers revisitée", "Snickers-inspired dessert glass", null, "Un crumble maison, un caramel au beurre salé fait maison, une ganache montée au chocolat au lait et des noix de pécan caramélisées.", "Homemade crumble, homemade salted butter caramel, whipped milk chocolate ganache and caramelised pecans."],
+    ["Panna cotta aux fruits rouges", "Red berry panna cotta", null, "Panna cotta accompagnée d’un crumble maison, de brisures de framboises fraîches et de zestes de citron vert.", "Panna cotta served with homemade crumble, pieces of fresh raspberry and lime zest."],
     ['Gâteau tout choco','All-chocolate cake',9,'Gâteau au chocolat, crème vanille, glace vanille','Chocolate cake, vanilla cream, vanilla ice cream'],
     ['Crème brûlée','Crème brûlée',9,'Crème brûlée, crème vanille, fruits rouges','Crème brûlée, vanilla cream, red berries'],
     ['Profiteroles','Profiteroles',12,'Choux garnis de glace vanille, chocolat croquant, généreusement nappés de chocolat chaud','Choux buns filled with vanilla ice cream, crunchy chocolate, generously topped with hot chocolate'],

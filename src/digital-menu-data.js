@@ -31,11 +31,7 @@ export const categories = [
   { id:'plateaux', name:['Pièces & plateaux','Cuts & sharing platters'], short:['À partager','To share'], items:[
     ['Châteaubriand','Châteaubriand',199,'Env. 1 kg · 4 accompagnements et 4 sauces au choix','Approx. 1 kg · 4 sides and 4 sauces of your choice'],
     ['Faux-filet','Sirloin steak',179,'Env. 1 kg · 4 accompagnements et 4 sauces au choix','Approx. 1 kg · 4 sides and 4 sauces of your choice'],
-    ['Travers de bœuf fumés','Smoked beef short ribs',120,'Env. 1,5 kg · 4 accompagnements et 4 sauces au choix','Approx. 1.5 kg · 4 sides and 4 sauces of your choice'],
     ['Tomahawk steak (Aberdeen Angus)','Tomahawk steak (Aberdeen Angus)',110,'Env. 1 kg · 3 accompagnements et 3 sauces au choix','Approx. 1 kg · 3 sides and 3 sauces of your choice'],
-    ['Parillada 2 personnes','Parillada for 2',69,'Faux-filet, magret, côtelettes d’agneau · 3 sauces et 3 accompagnements','Sirloin, duck breast, lamb cutlets · 3 sauces and 3 sides'],
-    ['Parillada 3 personnes','Parillada for 3',99,'Faux-filet, magret, côtelettes d’agneau, poulet · 4 sauces et 4 accompagnements','Sirloin, duck breast, lamb cutlets, chicken · 4 sauces and 4 sides'],
-    ['Parillada 4 personnes','Parillada for 4',139,'Faux-filet, magret, côtelettes d’agneau, poulet, onglet de bœuf · 5 sauces et 5 accompagnements','Sirloin, duck breast, lamb cutlets, chicken, hanger steak · 5 sauces and 5 sides'],
     ['Parillada 5 personnes','Parillada for 5',169,'Faux-filet, magret, côtelettes d’agneau, filet de bœuf, poulet · 6 sauces et 6 accompagnements','Sirloin, duck breast, lamb cutlets, beef fillet, chicken · 6 sauces and 6 sides'],
   ]},
   { id:'signature', name:['Plats signature','Signature dishes'], short:['Signatures','Signatures'], items:[

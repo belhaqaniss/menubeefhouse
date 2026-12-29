@@ -24,3 +24,10 @@ html[dir=rtl] .location{text-align:right}
 html[dir=rtl] .category-heading i{margin:0 10px 0 0}
 html[lang=el] :is(.dish h3,.category-heading h2,.extras-card h3){overflow-wrap:anywhere}
 @media(max-width:415px){.language{gap:0;padding-inline:4px}.language button{font-size:12px}.language [lang=ar]{font-size:15px}}
+
+.pdf-options{display:grid;gap:8px;font-size:12px}
+.navigation .pdf-options{margin:24px 6px 0;padding-top:16px;border-top:1px solid var(--line)}
+.pdf-options>div{display:flex;flex-wrap:wrap;gap:8px}
+.pdf-options a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid currentColor;border-radius:4px;text-decoration:none}
+.pdf-options a:hover{text-decoration:underline}
+@media(max-width:850px){.navigation .pdf-options{display:none}}

@@ -23,13 +23,18 @@ const price=n=>new Intl.NumberFormat(languages[lang].locale,{style:'currency',cu
 const searchIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>';
 
 function render(){
-  const t=copy[lang];document.documentElement.lang=lang===4?'zh-Hans':languages[lang].code;document.documentElement.dir=languages[lang].dir||'ltr';document.title=`Beef House — ${t.menu} | Marseille`;
+  const t=copy[lang];
+  const pdfLinks = `<div class="pdf-options"><span>${esc(t.pdf)}</span><div>
+    <a href="${base}menu-beef-house-fr.pdf" target="_blank" rel="noopener" lang="fr" aria-label="Carte PDF en français">PDF FR ↗</a>
+    <a href="${base}menu-beef-house-en.pdf" target="_blank" rel="noopener" lang="en" aria-label="English menu PDF">PDF EN ↗</a>
+  </div></div>`;
+  document.documentElement.lang=lang===4?'zh-Hans':languages[lang].code;document.documentElement.dir=languages[lang].dir||'ltr';document.title=`Beef House — ${t.menu} | Marseille`;
   document.querySelector('#app').innerHTML=`<a class="skip" href="#carte">${t.menu}</a>
   <header class="masthead"><a class="brand" href="#top" aria-label="Beef House"><span>BEEF HOUSE</span><small>VIEUX-PORT · STEAK HOUSE PREMIUM</small></a><div class="language" dir="ltr" role="group" aria-label="${t.language}">${languages.map((l,i)=>`<button data-lang="${i}" lang="${l.code}" aria-label="${l.name}" aria-pressed="${lang===i}">${l.label}</button>`).join('')}</div></header>
   <main id="top"><section class="intro"><div class="intro-copy"><p class="eyebrow">${t.welcome}</p><h1>${t.menu}<span>.</span></h1><p class="intro-line">${t.intro}</p><p class="location" dir="ltr">33 Quai des Belges <span>·</span> Marseille</p></div><figure><img src="${base}images/photos/31-dsc06330.webp" alt="${t.image}" fetchpriority="high"><figcaption>${t.caption}</figcaption></figure></section>
-  <div class="menu-layout"><aside class="navigation"><p class="eyebrow nav-title">${t.menu}</p><nav aria-label="${t.nav}">${categories.map((c,i)=>`<a href="#${c.id}"><span class="nav-number">${String(i+1).padStart(2,'0')}</span>${text(c.short)}</a>`).join('')}<a href="#accompagnements"><span class="nav-number">${String(categories.length+1).padStart(2,'0')}</span>${t.extras}</a></nav><a class="pdf-link" href="${base}menu-beef-house.pdf" target="_blank" rel="noopener">${t.pdf} <span aria-hidden="true">↗</span></a></aside>
+  <div class="menu-layout"><aside class="navigation"><p class="eyebrow nav-title">${t.menu}</p><nav aria-label="${t.nav}">${categories.map((c,i)=>`<a href="#${c.id}"><span class="nav-number">${String(i+1).padStart(2,'0')}</span>${text(c.short)}</a>`).join('')}<a href="#accompagnements"><span class="nav-number">${String(categories.length+1).padStart(2,'0')}</span>${t.extras}</a></nav>${pdfLinks}</aside>
   <div class="menu-content" id="carte"><div class="search-row"><label class="search">${searchIcon}<input type="search" id="menu-search" placeholder="${t.search}" aria-label="${t.search}" value="${esc(query)}"><button class="clear-search" aria-label="${t.reset}" ${query?'':'hidden'}>×</button></label><p class="search-status" role="status" aria-live="polite"></p></div><div id="menu-sections"></div><p class="allergen-note">${t.note}</p></div></div></main>
-  <footer><div><span class="footer-brand">BEEF HOUSE</span><p>${t.tag}</p></div><p>${t.origin}</p><a href="${base}menu-beef-house.pdf" target="_blank" rel="noopener">${t.pdf} ↗</a><a href="#top">${t.top} ↑</a></footer>`;
+  <footer><div><span class="footer-brand">BEEF HOUSE</span><p>${t.tag}</p></div><p>${t.origin}</p>${pdfLinks}<a href="#top">${t.top} ↑</a></footer>`;
   renderSections();
   document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>{
     lang=Number(button.dataset.lang);const url=new URL(location.href);url.searchParams.set('lang',languages[lang].code);history.replaceState(null,'',url);render();document.querySelector(`[data-lang="${lang}"]`)?.focus();

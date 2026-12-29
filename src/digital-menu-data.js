@@ -10,7 +10,7 @@ export const categories = [
   { id:'chaudes', name:['Entrées chaudes','Hot starters'], short:['Entrées chaudes','Hot starters'], items:[
     ['Os à moelle grillé','Grilled bone marrow',12,'Fleur de sel, persil, pain toasté','Fleur de sel, parsley, toasted bread'],
     ['Camembert rôti au four','Oven-roasted camembert',18,'Jeunes pousses, miel, thym, pain grillé à l’ail des ours','Baby leaves, honey, thyme, toast with wild garlic'],
-    ['Meat & Sushi Rice','Meat & Sushi Rice',18,'',''],
+    ['Meat & Sushi Rice','Meat & Sushi Rice',18,'Bœuf accompagné de riz à sushi.','Beef served with sushi rice.'],
     ['Wagyu & Sushi Rice','Wagyu & Sushi Rice',28,'Riz à sushi délicat, confit d’oignons fondant et émincé de Wagyu juste saisi','Delicate sushi rice, sweet onion confit and lightly seared Wagyu'],
     ['Croc Cecina','Truffle Cecina Croc',19,'Truffe, cecina, comté','Truffle, cecina, comté'],
     ['Tacos du Beef House','Beef House Tacos',18,'Bœuf savoureux, avocat fondant, sauce dynamite','Savoury beef, creamy avocado, dynamite sauce'],
